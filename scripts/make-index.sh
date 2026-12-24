@@ -11,7 +11,8 @@ else
   apt-ftparchive packages "$SCAN" | sed "s#^Filename: .*/#Filename: debs/#" > Packages
 fi
 # 合并外部源（魔王源 / 搬运源）：本地没有的包改写上游绝对地址；
-# 上游 raw 已失效时由 merge-external.py 按包名改指作者官方镜像（修 404）
+# 上游 raw 已失效时由 merge-external.py 按包名改指作者官方镜像（修 404），
+# 无法镜像补位的死链直接丢弃
 if [ -f scripts/merge-external.py ] && command -v python3 >/dev/null 2>&1; then
   python3 scripts/merge-external.py || echo "(外部源合并跳过)"
 fi
@@ -20,6 +21,10 @@ fi
 # 导致 Packages.gz / Release 停留在旧状态，源刷新时报哈希不匹配。
 if [ -f overrides.json ] && command -v python3 >/dev/null 2>&1; then
   python3 scripts/apply-overrides.py || echo "(override 应用跳过)"
+fi
+# 分类归一化：把 Section 收敛成固定中文分类（幂等，可反复跑）
+if [ -f scripts/normalize-section.py ] && command -v python3 >/dev/null 2>&1; then
+  python3 scripts/normalize-section.py Packages || echo "(分类归一化跳过)"
 fi
 # 压缩索引必须紧跟 Packages 生成之后：gz 与 bz2 都要重做，
 # 否则客户端若命中 Packages.bz2 会拿到旧索引（表现为装包 404）
