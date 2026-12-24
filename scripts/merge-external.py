@@ -7,10 +7,13 @@
 2) 在线外部源（SOURCES）合并；本地没命中且回落镜像（MIRRORS）里有同
    (Package, Architecture) 的包 -> 整条记录改用镜像（Version/Size/哈希/Filename
    以镜像为准，展示/依赖字段从原记录补齐），上游 debs 被清空造成的 404 就改指作者官方源
-3) 历史失效链接修复（legacy）：mowang7426/mowang 的 raw debs 已被整目录清空，
-   其索引 https://mowang7426.github.io/mowang/Packages 也已 404，
-   包清单只能从「仓库 HEAD 的上一版 Packages」继承：提取其中指向 BROKEN_HOSTS
-   的记录，落盘 scripts/legacy-mowang.txt 固化，同样走「本地命中 -> 镜像补位 -> 保留原样」
+3) 继承修复（legacy）：构建机常常拉不到外部索引（海外 IP / 上游 404），一旦拉不到
+   索引就会缩水上千条。做法是：
+   - 从仓库 HEAD 的上一版 Packages 提取所有「绝对外链」记录（debs/ 本地记录由
+     apt-ftparchive 重新生成，不继承）
+   - 落盘 scripts/legacy-mowang.txt 固化，下次构建即使完全断网也不掉包
+   - 每条按「本地命中 -> 镜像补位 -> 保留原链」处理，失效上游（mowang raw 已被
+     整目录清空）自动改指作者官方镜像
 """
 import os, sys, re, subprocess, urllib.request, urllib.parse
 
@@ -26,7 +29,7 @@ MIRRORS = [
     ("mjh", "https://apt.mjh.im/Packages", "https://apt.mjh.im/"),
 ]
 
-# 已被清空/整体 404 的上游文件根
+# 已被清空/整体 404 的上游文件根（用于统计与镜像优先）
 BROKEN_HOSTS = (
     "raw.githubusercontent.com/mowang7426/mowang/",
 )
@@ -175,6 +178,16 @@ def is_broken(fn):
     return any(h in (fn or "") for h in BROKEN_HOSTS)
 
 
+def is_external(fn):
+    """绝对外链（不含本仓库 debs/ 与 Pages 自身）-> 需要继承，否则断源就丢包"""
+    fn = (fn or "").strip()
+    if fn.startswith("debs/"):
+        return False
+    if fn.startswith("https://1928408314.github.io"):
+        return False
+    return fn.startswith("http://") or fn.startswith("https://")
+
+
 def local_filename(rec, fn):
     lines, done = [], False
     for line in rec.split("\n"):
@@ -198,14 +211,15 @@ def raw_filename(rec, fn, base):
 
 
 def repair_record(rec, have, midx):
-    """单条失效记录：本地命中 -> 镜像补位 -> 保留原样。返回 (新记录, 状态)"""
+    """单条记录：本地命中 -> 镜像补位（仅失效上游） -> 保留原样。返回 (新记录, 状态)"""
     f = fields(rec)
     fn = basename(f.get("filename"))
     if fn in have:
         return local_filename(rec, fn), "local"
-    m = lookup_mirror(midx, f.get("package"), f.get("architecture"))
-    if m:
-        return mirror_record(m[0], m[1], rec), "mirror"
+    if is_broken(f.get("filename")):
+        m = lookup_mirror(midx, f.get("package"), f.get("architecture"))
+        if m:
+            return mirror_record(m[0], m[1], rec), "mirror"
     return rec, "keep"
 
 
@@ -225,7 +239,7 @@ def prev_from_git():
 
 
 def load_legacy():
-    """上一版 Packages + 固化的 legacy 清单里，所有指向已失效上游的记录"""
+    """上一版 Packages + 固化的 legacy 清单里，所有绝对外链记录"""
     recs, seen = [], set()
     prev_paths = [PREV_PACKAGES]
     if not os.path.isfile(PREV_PACKAGES):
@@ -241,7 +255,10 @@ def load_legacy():
             f = fields(rec)
             if "package" not in f:
                 continue
-            if path != LEGACY_FILE and not is_broken(f.get("filename")):
+            fn = f.get("filename")
+            # 固化清单本身已经是处理过的成品，整份继承；
+            # 上一版 Packages 只继承外链（debs/ 本地记录交给 apt-ftparchive 重生成）
+            if path != LEGACY_FILE and not is_external(fn):
                 continue
             key = (f.get("package"), f.get("version"), f.get("architecture"))
             if key in seen:
@@ -307,7 +324,7 @@ def main():
                 fh.write("\n" + "\n\n".join(out) + "\n")
         print("  [%s] 合并 %d 条 (本地 %d, 镜像 %d, 重复 %d)" % (name, added, loc, mir, dup))
 
-    # --- 2) 历史失效链接修复 ---
+    # --- 2) 外链继承 + 失效上游补位 ---
     legacy = load_legacy()
     stats = {"local": 0, "mirror": 0, "keep": 0}
     fixed, pruned = [], 0
@@ -328,10 +345,10 @@ def main():
     if fixed:
         with open("Packages", "a", encoding="utf-8") as fh:
             fh.write("\n" + "\n\n".join(fixed) + "\n")
-    print("  [legacy] 修复 %d 条 (本地 %d, 镜像 %d, 保留原链 %d, 重复跳过 %d)"
+    print("  [legacy] 继承 %d 条 (本地 %d, 镜像 %d, 保留原链 %d, 重复跳过 %d)"
           % (len(fixed), stats["local"], stats["mirror"], stats["keep"], pruned))
 
-    # 固化 legacy 清单，供下次构建；内容没变就不写，避免 repeat-push 循环
+    # 固化清单，供下次构建；内容没变就不写，避免重复触发
     if fixed:
         body = "\n\n".join(fixed) + "\n"
         old = None
