@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-统一插件分类：把 Packages 里的 Section 归一化成固定中文分类（幂等）。
+统一插件分类：把 Packages 里的 Section 归一化成固定中文分类。
 
-- 已有明确语义的 Section 直接映射（微信插件 -> 应用增强，插件依赖 -> 越狱依赖 ...）
-- 笼统的（杂七杂八 / Tweaks / 工具 / 实用工具 / Hello系列 / zqbb Tweaks ...）按
-  Name -> Package -> Description 的关键词打分细分，命中不了落「其他」
-- 已经是目标分类名的记录保持不动，反复跑结果一致
+判定顺序：
+1) SECTION_MAP —— 原始来源里语义明确的 Section 直接映射
+2) 已经是目标分类名 —— 保持不动（幂等）；「越狱工具 / 破解与解锁」除外，每轮按规则重算
+3) NAME_RULES —— 只看 Name + Package 的强特征词（避开「支持巨魔」「进安全模式」这类
+   满篇都有的描述广告语）
+4) RULES —— Name + Package + Description 的关键词，自上而下先命中先归位
+5) 命中不了落「其他」
 """
 import os
 import sys
@@ -17,7 +20,6 @@ SECTION_MAP = {
     "系统美化": "界面美化",
     "微信插件": "应用增强",
     "抖音插件": "应用增强",
-    "软件破解": "破解与解锁",
     "插件依赖": "越狱依赖",
     "自研插件": "自研插件",
     "分屏插件": "多任务与分屏",
@@ -30,9 +32,17 @@ SECTION_MAP = {
 }
 
 VAGUE = {
-    "杂七杂八", "Tweaks", "tweaks", "工具", "实用工具", "zqbb Tweaks", "zqbb tweaks",
-    "Hello系列", "其他", "Misc", "misc", "Utilities", " ",
+    "杂七杂八", "软件破解", "Tweaks", "tweaks", "工具", "实用工具",
+    "zqbb Tweaks", "zqbb tweaks", "Hello系列", "其他", "Misc", "misc", "Utilities", " ",
 }
+
+# 强特征：只匹配 Name + Package
+NAME_RULES = [
+    ("越狱工具", ["巨魔", "trollstore", "系统信息", "system info", "插件备份", "tweaktool",
+                 "tweak tool", "cocoatop", "installedpackages", "appdata", "filza",
+                 "apps manager", "进程管理", "掉签", "antirevoke", "签名"]),
+    ("破解与解锁", ["破解", "crack", "keygen", "注册机", "解锁"]),
+]
 
 RULES = [
     ("应用增强", ["微信", "wechat", "qq", "抖音", "douyin", "tiktok", "闲鱼",
@@ -40,10 +50,6 @@ RULES = [
                  "快手", "网易云", "酷狗", "贴吧", "知乎", "美团", "高德", "钉钉", "soul"]),
     ("越狱依赖", ["依赖", "dependency", "substrate", "基板", "preferenceloader", "libhooker",
                  "ellekit", "运行库", "rootless-compat", "roothide-compat", "开源库"]),
-    ("越狱工具", ["巨魔", "trollstore", "越狱", "jailbreak", "插件备份", "系统信息",
-                 "system info", "tweak tool", "tweaktool", "清除越狱", "注销", "重启",
-                 "重启桌面", "签名", "自签", "filza", "sileo", "cydia", "santander",
-                 "引导", "dump"]),
     ("多任务与分屏", ["多任务", "分屏", "画中画", "悬浮窗", "小窗", "splitview",
                      "switcher", "后台切换", "台前调度"]),
     ("控制中心", ["控制中心", "control center", "controlcenter", "prysm", "bigsurcenter",
@@ -54,7 +60,8 @@ RULES = [
                        "island", "上岛", "网速", "运营商", "carrier", "信号"]),
     ("主屏幕与图标", ["主屏幕", "图标", "icon", "角标", "badge", "文件夹", "folder", "dock",
                      "桌面", "桌宠", "app 库", "appdrawer", "布局", "小组件", "widget",
-                     "启动器", "底栏", "小白条", "home bar", "软件数量", "installed apps", "27home"]),
+                     "启动器", "底栏", "小白条", "home bar", "软件数量", "installed apps",
+                     "27home"]),
     ("键盘与输入", ["键盘", "keyboard", "输入法", "输入", "打字", "光标", "剪贴板", "剪贴",
                    "剪切板", "粘贴板", "clipboard", "copylog"]),
     ("电池与充电", ["电池", "battery", "充电", "charge", "电量", "百分比", "省电", "健康度"]),
@@ -74,8 +81,13 @@ RULES = [
     ("自动化与手势", ["手势", "gesture", "自动化", "脚本", "连点", "autotouch", "按键",
                      "宏", "macro", "滑动", "scroll", "自动", "touch", "快捷键", "快捷指令",
                      "快捷方式"]),
-    ("破解与解锁", ["破解", "解锁", "内购", "会员", "授权", "vip", "crack", "完整版",
-                   "付费", "高级版", "去限制", "激活码", "注册机", "keygen"]),
+    ("破解与解锁", ["内购", "会员", "授权", "vip", "完整版", "付费", "高级版", "去限制",
+                   "激活码"]),
+    # 第三方 App 的 hook/净化类兜底（不含「优化」这类会和性能插件撞的词）
+    ("应用增强", ["屏蔽越狱", "越狱检测", "去开屏", "开屏", "优惠券", "网盘", "浏览器",
+                 "小说", "头条", "京东", "百度", "番茄", "皮皮虾", "茅台", "比亚迪",
+                 "消消乐", "视频下载", "短视频", "testflight", "flex", "伪造设备",
+                 "设备型号", "回收站", "配对", "阅读"]),
     ("界面美化", ["美化", "theme", "主题", "字体", "font", "毛玻璃", "blur", "透明",
                  "颜色", "color", "圆角", "动画", "animation", "深色", "dark", "浅色",
                  "壁纸", "wallpaper", "设置美化", "ui", "气泡", "弹窗美化", "符号", "siri",
@@ -84,7 +96,8 @@ RULES = [
                  "双击", "单击", "特效", "息屏显示", "时间", "电池健康"]),
 ]
 
-TARGETS = set(SECTION_MAP.values()) | {c for c, _ in RULES} | {"其他"}
+TARGETS = (set(SECTION_MAP.values()) | {c for c, _ in RULES} | {c for c, _ in NAME_RULES}
+           | {"其他"}) - {"越狱工具", "破解与解锁"}
 
 
 def fields(rec):
@@ -98,6 +111,11 @@ def fields(rec):
 
 
 def classify(name, pkg, desc):
+    nm = " ".join([name or "", pkg or ""]).lower()
+    for cat, kws in NAME_RULES:
+        for kw in kws:
+            if kw.lower() in nm:
+                return cat
     hay = " ".join([name or "", pkg or "", desc or ""]).lower()
     for cat, kws in RULES:
         for kw in kws:
