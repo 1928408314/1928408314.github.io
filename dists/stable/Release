@@ -9,20 +9,20 @@ Description: 爱玩机
 Support: https://1928408314.github.io/
 Icon: https://1928408314.github.io/CydiaIcon.png
 MD5Sum:
- 91bab4148c27c4b4047f9c894f174ac4 1865 main/binary-all/Packages
- 3f249413eab79c7d374bd4803e14f170 855 main/binary-all/Packages.gz
- 4ddff571e91f9387aae45c3ae7b52b28 100389 main/binary-iphoneos-arm/Packages
- 5b08dbe75bb0d95b4c2639b79dfb5005 30819 main/binary-iphoneos-arm/Packages.gz
- f33c5bb1783decbf8352a348d7fcb9f6 788659 main/binary-iphoneos-arm64/Packages
- f80aa1a40a6870205421cdb5fb2b1923 253955 main/binary-iphoneos-arm64/Packages.gz
- 1b961ad62d2330177cf2ffb80205ce88 68825 main/binary-iphoneos-arm64e/Packages
- b3116df9da5154f1b3caefb8d155117a 26656 main/binary-iphoneos-arm64e/Packages.gz
+ 04478fd7996ebbe2e59896154190a5ea 1865 main/binary-all/Packages
+ c2db12c6ac0a88b46100719d9cdf5431 856 main/binary-all/Packages.gz
+ 312a6ecae0331ee24f49384e1ec413a7 100311 main/binary-iphoneos-arm/Packages
+ fcb77d5fed36282d16eda628400882b9 30853 main/binary-iphoneos-arm/Packages.gz
+ 245162c4640da3f7cd787c755234c031 788704 main/binary-iphoneos-arm64/Packages
+ b42315443d9834c766f4cb2e021f0536 254043 main/binary-iphoneos-arm64/Packages.gz
+ 90fb3eb91b229a34d8a37bc7f5e40d1e 68867 main/binary-iphoneos-arm64e/Packages
+ 64869ed6eb65fad655a9a454faf472d7 26687 main/binary-iphoneos-arm64e/Packages.gz
 SHA256:
- 048d17bf0dfa25ad6005fe8778b47397ccae9f2d6669db72a647c31305d6d717 1865 main/binary-all/Packages
- 7a269fc9e8c4198b712b77c00985a56fe9b4cd020fb68ff52ffaadf9f6f45a6c 855 main/binary-all/Packages.gz
- f0ca92bc3fc232672f05ab1cd6956bf816ebf1cc1f7e7f20f5291228b44c47f7 100389 main/binary-iphoneos-arm/Packages
- 9f3d72b61c4ef3567315fde0ab964d07197b4e93cf96d8bd6a7b8809554e5b6e 30819 main/binary-iphoneos-arm/Packages.gz
- e1aabc7e873d6212e04eaa8cd77506dc3a01bdca6e08c2542fbd1f6e7e51afe3 788659 main/binary-iphoneos-arm64/Packages
- 29409c1acdba866ec34ecda851b5c03a39d9ee8b6c033771702fab7c07cd5dfd 253955 main/binary-iphoneos-arm64/Packages.gz
- e8ea72efae7ea7c6ca9e3d35e74663bda0b1825b18571fc21ba4abe8ba42ceb9 68825 main/binary-iphoneos-arm64e/Packages
- 7d3711e68cdf353fa14f3e3fcae84552f77ddda6f267e042ad706f51d0860762 26656 main/binary-iphoneos-arm64e/Packages.gz
+ 945763bf3f35a01e965c76cd362bfd716d7fb0a4677194f3e592ccd4ab007a93 1865 main/binary-all/Packages
+ 6ba7a30b2db54bba5694bfa94a6861ccd16727f41e196976b9e832a108fd413c 856 main/binary-all/Packages.gz
+ e06859a8bfb42be1092a0cc45329a01e8923e81b2e11b1b08d9f4f4041958d0f 100311 main/binary-iphoneos-arm/Packages
+ d1c1503bfb468f183986448ba9894ed933fbc02b079fec9aaaffe30b29fa34d3 30853 main/binary-iphoneos-arm/Packages.gz
+ 8bde33966a2a2d67e9fd3e74837e898e8176929a47ce0f8eabde9817025aaccf 788704 main/binary-iphoneos-arm64/Packages
+ 296be2109717bd6533a4d7768adbc406c80ac8fe0ebc23e19641340ee4d6c533 254043 main/binary-iphoneos-arm64/Packages.gz
+ 1a25c2c1c2c15a02676fa692c7972fa14afeb336d9b4f56fb389721b66787745 68867 main/binary-iphoneos-arm64e/Packages
+ a5edbbadb19356e2ef52ea9daf6ad90b427d99e5d5f20b4038ab67ee960d317c 26687 main/binary-iphoneos-arm64e/Packages.gz

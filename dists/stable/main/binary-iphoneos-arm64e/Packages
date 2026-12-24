@@ -63,7 +63,7 @@ SHA256: b491788b8309581363bffc9acf9fd6c8f499f2725aa20cb96b351b709efa9c0a
 Package: byg.iosios.net.autotouch
 Architecture: iphoneos-arm64e
 Version: 8.0.11
-Section: 越狱工具
+Section: 游戏相关
 Maintainer: 搬运工
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0)
@@ -81,7 +81,7 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: byg.iosios.net.dynamicpeninsula.roothide
 Version: 0.7-8
-Section: 越狱工具
+Section: 状态栏与灵动岛
 Maintainer: 搬运工
 Depends: mobilesubstrate, byg.iosios.net.limneoscrack-rootless, net.limneos.limtools-roothide, firmware(>=12.0)
 Architecture: iphoneos-arm64e
@@ -121,7 +121,7 @@ SHA256: ede8099a63268373dde0b9ef07183dcfdf447dec34faba17c3504dd8597d7165
 
 Package: byg.iosios.net.upsidedowned.roothide
 Version: 1.1-6+debug
-Section: 越狱工具
+Section: 控制中心
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Architecture: iphoneos-arm64e
@@ -260,7 +260,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64e
 Version: 1.6.1-5
-Section: 越狱工具
+Section: 破解与解锁
 Maintainer: zqbb
 Installed-Size: 10780
 Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_iphoneos-arm64e.deb
@@ -476,7 +476,7 @@ Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
 Package: com.axs.snapper3tag
 Architecture: iphoneos-arm64e
 Version: 5.2.0-326
-Section: 越狱工具
+Section: 主屏幕与图标
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1052
 Pre-Depends: rootless-compat (>= 0.9)
@@ -575,7 +575,7 @@ icon: https://huayuarc.github.io/icon/CopyVault@2x.png
 Package: com.bvn.squidforcecrack.rl
 Architecture: iphoneos-arm64e
 Version: 1.0.1-1
-Section: 越狱依赖
+Section: 破解与解锁
 Maintainer: BVN
 Installed-Size: 328
 Pre-Depends: rootless-compat(>= 0.9)
@@ -702,7 +702,7 @@ Author: 夜辰
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
-Section: 越狱工具
+Section: 主屏幕与图标
 Maintainer: crctdd
 Installed-Size: 300
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
@@ -954,7 +954,7 @@ Author: Rain
 Package: com.snapbackup
 Architecture: iphoneos-arm64e
 Version: 3.6.5
-Section: 越狱工具
+Section: 隐私与安全
 Maintainer: kanuo
 Installed-Size: 812
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -1271,7 +1271,7 @@ Name: Doleo (Roothide)
 Description: Download and keep local DEB packages in Sileo.
 Maintainer: Junhong
 Author: Junhong
-Section: 越狱工具
+Section: 隐私与安全
 Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 1.0.4
@@ -1408,7 +1408,7 @@ Homepage: https://tongzhi.weiaifadian.com/
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
-Section: 越狱工具
+Section: 状态栏与灵动岛
 Maintainer: CyPwn
 Installed-Size: 1060
 Pre-Depends: rootless-compat (>= 0.9)
