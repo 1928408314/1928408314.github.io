@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-把外部源索引合并进本仓库 Packages（多源），并修复失效的上游 raw 链接。
+把外部源索引合并进本仓库 Packages（多源）、修复失效链接、并清理死链。
 
-1) 本地 debs/ 命中 -> Filename 用 debs/<文件名>
-2) 在线外部源（SOURCES）合并；本地没命中且回落镜像（MIRRORS）里有同
-   (Package, Architecture) 的包 -> 整条记录改用镜像（Version/Size/哈希/Filename
-   以镜像为准，展示/依赖字段从原记录补齐），上游 debs 被清空造成的 404 就改指作者官方源
-3) 继承修复（legacy）：构建机常常拉不到外部索引（海外 IP / 上游 404），一旦拉不到
-   索引就会缩水上千条。做法是：
-   - 从仓库 HEAD 的上一版 Packages 提取所有「绝对外链」记录（debs/ 本地记录由
-     apt-ftparchive 重新生成，不继承）
-   - 落盘 scripts/legacy-mowang.txt 固化，下次构建即使完全断网也不掉包
-   - 每条按「本地命中 -> 镜像补位 -> 保留原链」处理，失效上游（mowang raw 已被
-     整目录清空）自动改指作者官方镜像
+阶段：
+1) apt-ftparchive 已生成本地 debs/ 记录（脚本启动时读入 Packages 作为底稿）
+2) 在线外部源（SOURCES）合并；本地没命中且回落镜像（MIRRORS）有同
+   (Package, Architecture) 的包 -> 整条改用镜像（Version/Size/哈希/Filename 以镜像为准，
+   展示/依赖字段从原记录补齐）。上游 debs 被清空造成的 404 直接改指作者官方源
+3) 继承（legacy）：从 /tmp/Packages.prev（构建机 = git 历史里最完整的那版 Packages）
+   或 scripts/legacy-mowang.txt 取绝对外链记录，避免外部索引拉不到时整源缩水
+4) 死链清理：
+   - 认定失效的上游（BROKEN_HOSTS，如 mowang raw 已整目录清空）且镜像补不到 -> 直接丢弃
+   - PROBE_EXTERNAL=1 时对剩余外链做 Range 探测；失败的先试镜像，仍失败则丢弃。
+     失败率 > 50% 视为探测本身不可靠（网络/被墙），本次放弃探测删除，避免误删整源
+5) 全量重写 Packages（不再 append），并把清理后的外链清单固化到 scripts/legacy-mowang.txt
 """
-import os, sys, re, subprocess, urllib.request, urllib.parse
+import os, sys, re, subprocess, urllib.request, urllib.error, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 SOURCES = [
     ("mowang", "https://mowang7426.github.io/mowang/Packages",
@@ -29,18 +31,19 @@ MIRRORS = [
     ("mjh", "https://apt.mjh.im/Packages", "https://apt.mjh.im/"),
 ]
 
-# 已被清空/整体 404 的上游文件根（用于统计与镜像优先）
+# 已被清空/整体 404 的上游文件根
 BROKEN_HOSTS = (
     "raw.githubusercontent.com/mowang7426/mowang/",
 )
 
 PREV_PACKAGES = os.environ.get("PREV_PACKAGES", "/tmp/Packages.prev")
 LEGACY_FILE = "scripts/legacy-mowang.txt"
+PROBE = os.environ.get("PROBE_EXTERNAL", "0") == "1"
 
 CACHE_DIR = "/tmp"
 KEEP_IF_MISSING = ("name", "description", "depends", "pre-depends", "conflicts",
                    "replaces", "provides", "section", "author", "maintainer",
-                   "icon", "depiction", "sileodepiction", "moderndepiction",
+                   "icon", "depiction", "sileodepiction", "modern depiction",
                    "homepage", "tag")
 
 
@@ -91,8 +94,21 @@ def absolute(base, fn):
     return base + urllib.parse.quote(p, safe="/")
 
 
+def is_broken(fn):
+    return any(h in (fn or "") for h in BROKEN_HOSTS)
+
+
+def is_external(fn):
+    """绝对外链（不含本仓库 debs/ 与 Pages 自身）"""
+    fn = (fn or "").strip()
+    if fn.startswith("debs/"):
+        return False
+    if fn.startswith("https://1928408314.github.io"):
+        return False
+    return fn.startswith("http://") or fn.startswith("https://")
+
+
 def build_mirror_index():
-    """(package, architecture) -> (fields, raw_record)；同键取版本最高"""
     idx = {}
     for name, url, base in MIRRORS:
         try:
@@ -127,13 +143,11 @@ def lookup_mirror(idx, pkg, arch):
     hit = idx.get((pkg.lower(), a))
     if hit:
         return hit
-    # roothide 变体：索引里常见「同包名 + arm64e」，官方源另开了 .roothide 包
     if a.endswith("arm64e"):
         for cand in (pkg + ".roothide", pkg + "-roothide", pkg.replace(".roothide", "")):
             hit = idx.get((cand.lower(), a))
             if hit:
                 return hit
-    # arm64 / arm 同类互认
     if a in ("iphoneos-arm64", "iphoneos-arm"):
         for alt in ("iphoneos-arm64", "iphoneos-arm"):
             hit = idx.get((pkg.lower(), alt))
@@ -143,8 +157,6 @@ def lookup_mirror(idx, pkg, arch):
 
 
 def mirror_record(mf, mrec, orig_rec):
-    """镜像记录为准（Package/Version/Arch/Size/哈希/Filename），
-    镜像缺少的展示/依赖字段从原记录补齐；不保留原 Package 名，避免 dpkg 校验不符"""
     out, got = [], set()
     for line in mrec.strip("\n").split("\n"):
         if not line.strip():
@@ -174,20 +186,6 @@ def mirror_record(mf, mrec, orig_rec):
     return "\n".join(out)
 
 
-def is_broken(fn):
-    return any(h in (fn or "") for h in BROKEN_HOSTS)
-
-
-def is_external(fn):
-    """绝对外链（不含本仓库 debs/ 与 Pages 自身）-> 需要继承，否则断源就丢包"""
-    fn = (fn or "").strip()
-    if fn.startswith("debs/"):
-        return False
-    if fn.startswith("https://1928408314.github.io"):
-        return False
-    return fn.startswith("http://") or fn.startswith("https://")
-
-
 def local_filename(rec, fn):
     lines, done = [], False
     for line in rec.split("\n"):
@@ -211,7 +209,7 @@ def raw_filename(rec, fn, base):
 
 
 def repair_record(rec, have, midx):
-    """单条记录：本地命中 -> 镜像补位（仅失效上游） -> 保留原样。返回 (新记录, 状态)"""
+    """本地命中 -> 镜像补位（失效上游优先）-> 原样。返回 (新记录|None, 状态)"""
     f = fields(rec)
     fn = basename(f.get("filename"))
     if fn in have:
@@ -220,45 +218,51 @@ def repair_record(rec, have, midx):
         m = lookup_mirror(midx, f.get("package"), f.get("architecture"))
         if m:
             return mirror_record(m[0], m[1], rec), "mirror"
+        return None, "drop"
     return rec, "keep"
 
 
-def prev_from_git():
-    """make-index.sh 用 apt-ftparchive 直接覆盖 Packages，
-    上一版索引只能从仓库 HEAD 取（构建机上是 git checkout）"""
+def probe(url, timeout=15):
+    """Range GET 探测：任何 2xx/3xx 都算活"""
     try:
-        out = subprocess.run(["git", "show", "HEAD:Packages"],
-                             capture_output=True, timeout=60)
+        req = urllib.request.Request(url, headers={"User-Agent": "curl/8", "Range": "bytes=0-0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return 200 <= r.status < 400
+    except urllib.error.HTTPError as e:
+        return e.code in (200, 206, 301, 302, 303, 307, 308)
+    except Exception:
+        return False
+
+
+def probe_all(urls, workers=24):
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return dict(zip(urls, ex.map(probe, urls)))
+
+
+def prev_source():
+    if os.path.isfile(LEGACY_FILE):
+        return [LEGACY_FILE]
+    if os.path.isfile(PREV_PACKAGES):
+        return [PREV_PACKAGES]
+    try:
+        out = subprocess.run(["git", "show", "HEAD:Packages"], capture_output=True, timeout=60)
         if out.returncode == 0 and len(out.stdout) > 1000:
             p = os.path.join(CACHE_DIR, "Packages.prev.head")
             open(p, "wb").write(out.stdout)
-            return p
+            return [p]
     except Exception as e:
         print("  [legacy] git HEAD 读取失败: %s" % e)
-    return None
+    return []
 
 
 def load_legacy():
-    """上一版 Packages + 固化的 legacy 清单里，所有绝对外链记录"""
     recs, seen = [], set()
-    prev_paths = [PREV_PACKAGES]
-    if not os.path.isfile(PREV_PACKAGES):
-        gp = prev_from_git()
-        if gp:
-            prev_paths = [gp]
-    for path in prev_paths + [LEGACY_FILE]:
-        if not os.path.isfile(path):
-            continue
+    for path in prev_source():
         txt = open(path, encoding="utf-8", errors="replace").read()
         for rec in txt.split("\n\n"):
             rec = rec.strip("\n")
             f = fields(rec)
-            if "package" not in f:
-                continue
-            fn = f.get("filename")
-            # 固化清单本身已经是处理过的成品，整份继承；
-            # 上一版 Packages 只继承外链（debs/ 本地记录交给 apt-ftparchive 重生成）
-            if path != LEGACY_FILE and not is_external(fn):
+            if "package" not in f or not is_external(f.get("filename")):
                 continue
             key = (f.get("package"), f.get("version"), f.get("architecture"))
             if key in seen:
@@ -269,24 +273,29 @@ def load_legacy():
 
 
 def main():
-    local = open("Packages", encoding="utf-8", errors="replace").read() if os.path.isfile("Packages") else ""
-    seen = set()
-    for rec in local.split("\n\n"):
+    base = open("Packages", encoding="utf-8", errors="replace").read() if os.path.isfile("Packages") else ""
+    recs, seen = [], set()
+    for rec in base.split("\n\n"):
+        rec = rec.strip("\n")
+        if not rec.strip():
+            continue
         f = fields(rec)
-        if "package" in f:
-            seen.add((f.get("package"), f.get("version"), f.get("architecture")))
+        if "package" not in f:
+            continue
+        recs.append(rec)
+        seen.add((f.get("package"), f.get("version"), f.get("architecture")))
 
     have = set(os.listdir("debs")) if os.path.isdir("debs") else set()
     midx = build_mirror_index()
 
     # --- 1) 在线外部源 ---
-    for name, url, base in SOURCES:
+    for name, url, src_base in SOURCES:
         try:
             up = fetch(url)
         except Exception as e:
             print("  [%s] 拉取失败: %s" % (name, e))
             continue
-        out, added, dup, loc, mir = [], 0, 0, 0, 0
+        added = dup = loc = mir = 0
         for rec in up.split("\n\n"):
             rec = rec.strip("\n")
             if not rec.strip():
@@ -294,8 +303,7 @@ def main():
             f = fields(rec)
             if "package" not in f or "filename" not in f:
                 continue
-            key = (f.get("package"), f.get("version"), f.get("architecture"))
-            if key in seen:
+            if (f.get("package"), f.get("version"), f.get("architecture")) in seen:
                 dup += 1
                 continue
             fn = basename(f["filename"])
@@ -308,7 +316,7 @@ def main():
                     newrec = mirror_record(m[0], m[1], rec)
                     mir += 1
                 else:
-                    newrec = raw_filename(rec, fn, base)
+                    newrec = raw_filename(rec, fn, src_base)
             if not newrec:
                 continue
             nf = fields(newrec)
@@ -317,55 +325,78 @@ def main():
                 dup += 1
                 continue
             seen.add(nkey)
-            out.append(newrec)
+            recs.append(newrec)
             added += 1
-        if out:
-            with open("Packages", "a", encoding="utf-8") as fh:
-                fh.write("\n" + "\n\n".join(out) + "\n")
         print("  [%s] 合并 %d 条 (本地 %d, 镜像 %d, 重复 %d)" % (name, added, loc, mir, dup))
 
-    # --- 2) 外链继承 + 失效上游补位 ---
-    legacy = load_legacy()
-    stats = {"local": 0, "mirror": 0, "keep": 0}
-    fixed, pruned = [], 0
-    for rec in legacy:
-        key = (fields(rec).get("package"), fields(rec).get("version"), fields(rec).get("architecture"))
+    # --- 2) 外链继承 ---
+    stats = {"local": 0, "mirror": 0, "keep": 0, "drop": 0}
+    pruned = 0
+    for rec in load_legacy():
+        f = fields(rec)
+        key = (f.get("package"), f.get("version"), f.get("architecture"))
         if key in seen:
             pruned += 1
             continue
         newrec, how = repair_record(rec, have, midx)
+        stats[how] += 1
+        if not newrec:
+            continue
         nf = fields(newrec)
         nkey = (nf.get("package"), nf.get("version"), nf.get("architecture"))
         if nkey in seen:
             pruned += 1
             continue
-        stats[how] += 1
         seen.add(nkey)
-        fixed.append(newrec)
-    if fixed:
-        with open("Packages", "a", encoding="utf-8") as fh:
-            fh.write("\n" + "\n\n".join(fixed) + "\n")
-    print("  [legacy] 继承 %d 条 (本地 %d, 镜像 %d, 保留原链 %d, 重复跳过 %d)"
-          % (len(fixed), stats["local"], stats["mirror"], stats["keep"], pruned))
+        recs.append(newrec)
+    print("  [legacy] 继承 (本地 %d, 镜像 %d, 保留 %d, 丢弃死链 %d, 重复 %d)"
+          % (stats["local"], stats["mirror"], stats["keep"], stats["drop"], pruned))
 
-    # 固化清单，供下次构建；内容没变就不写，避免重复触发
-    if fixed:
-        body = "\n\n".join(fixed) + "\n"
-        old = None
-        if os.path.isfile(LEGACY_FILE):
-            old = open(LEGACY_FILE, encoding="utf-8", errors="replace").read()
-        if old != body:
-            d = os.path.dirname(LEGACY_FILE)
-            if d:
-                os.makedirs(d, exist_ok=True)
-            with open(LEGACY_FILE, "w", encoding="utf-8", newline="\n") as fh:
-                fh.write(body)
-            print("  [legacy] 清单已固化 -> %s (%d 条)" % (LEGACY_FILE, len(fixed)))
+    # --- 3) 探测外链，失败的清掉（带整体不可靠保护） ---
+    if PROBE:
+        urls = [fields(r).get("filename") for r in recs if is_external(fields(r).get("filename"))]
+        urls = list(dict.fromkeys(urls))
+        print("  [probe] 探测 %d 条外链..." % len(urls))
+        res = probe_all(urls)
+        dead = [u for u in urls if not res.get(u)]
+        rate = (len(dead) / len(urls)) if urls else 0
+        if rate > 0.5:
+            print("  [probe] 失败率 %.0f%% > 50%%，判定为探测环境不可靠，本次不删除" % (rate * 100))
         else:
-            print("  [legacy] 清单未变化")
+            out, fixed2, dropped = [], 0, 0
+            for rec in recs:
+                f = fields(rec)
+                fn = f.get("filename")
+                if is_external(fn) and not res.get(fn):
+                    m = lookup_mirror(midx, f.get("package"), f.get("architecture"))
+                    if m:
+                        out.append(mirror_record(m[0], m[1], rec))
+                        fixed2 += 1
+                    else:
+                        dropped += 1
+                    continue
+                out.append(rec)
+            recs = out
+            print("  [probe] 死链 %d 条：镜像救回 %d，删除 %d" % (len(dead), fixed2, dropped))
 
-    tot = sum(1 for b in open("Packages", encoding="utf-8", errors="replace").read().split("\n\n") if "Package:" in b)
-    print("  合计 %d 条记录" % tot)
+    # --- 4) 全量重写 + 固化外链清单 ---
+    recs.sort(key=lambda r: (fields(r).get("package") or "", fields(r).get("architecture") or ""))
+    with open("Packages", "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n\n".join(recs) + "\n")
+
+    legacy_body = "\n\n".join([r for r in recs if is_external(fields(r).get("filename"))]) + "\n"
+    old = open(LEGACY_FILE, encoding="utf-8", errors="replace").read() if os.path.isfile(LEGACY_FILE) else None
+    if old != legacy_body:
+        d = os.path.dirname(LEGACY_FILE)
+        if d:
+            os.makedirs(d, exist_ok=True)
+        with open(LEGACY_FILE, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(legacy_body)
+        print("  [legacy] 外链清单已固化 (%d 条)" % (legacy_body.count("\nPackage: ") + legacy_body.startswith("Package: ")))
+    else:
+        print("  [legacy] 清单未变化")
+
+    print("  合计 %d 条记录" % len(recs))
     return 0
 
 
