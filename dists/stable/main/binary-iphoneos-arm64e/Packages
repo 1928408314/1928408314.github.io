@@ -21,7 +21,7 @@ SHA256: 94622aaa0bcbd3ad15c35475b77504a29ba7d9fac80bd8dda3f0709af5f4cf5d
 
 Package: byg.iosios.net.audiorecorderxs.cn.hide
 Version: 5.1-3
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64e
@@ -63,7 +63,7 @@ SHA256: b491788b8309581363bffc9acf9fd6c8f499f2725aa20cb96b351b709efa9c0a
 Package: byg.iosios.net.autotouch
 Architecture: iphoneos-arm64e
 Version: 8.0.11
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0)
@@ -81,7 +81,7 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: byg.iosios.net.dynamicpeninsula.roothide
 Version: 0.7-8
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Depends: mobilesubstrate, byg.iosios.net.limneoscrack-rootless, net.limneos.limtools-roothide, firmware(>=12.0)
 Architecture: iphoneos-arm64e
@@ -101,7 +101,7 @@ SHA256: aaa137223d7697dd2a2bc6aa31a2e1f5aba4fe4e7f010696d7fdc29435b4934e
 
 Package: byg.iosios.net.fixset.roothide
 Version: 1.1
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
@@ -121,7 +121,7 @@ SHA256: ede8099a63268373dde0b9ef07183dcfdf447dec34faba17c3504dd8597d7165
 
 Package: byg.iosios.net.upsidedowned.roothide
 Version: 1.1-6+debug
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Architecture: iphoneos-arm64e
@@ -181,7 +181,7 @@ SHA256: 8275e64dba5e0263bd00ab7bf401558e05f5c7e7c79e2954faeaab62ef7a3ec0
 Package: cn.octoforce.squidextender.roothide
 Architecture: iphoneos-arm64e
 Version: 3.7.4+offline.1
-Section: 手势键盘
+Section: 键盘与输入
 Maintainer: SquidForce, Backup
 Installed-Size: 10254
 Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
@@ -200,7 +200,7 @@ SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squi
 Package: cn.octoforce.squidgesturepro.roothide
 Architecture: iphoneos-arm64e
 Version: 2.7.6-1
-Section: 手势键盘
+Section: 键盘与输入
 Maintainer: 刀哥
 Installed-Size: 6762
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
@@ -219,7 +219,7 @@ SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squi
 Package: cn.zqbb.fix120hz
 Architecture: iphoneos-arm64e
 Version: 3.3.3-3
-Section: Tweaks
+Section: 性能与温控
 Maintainer: zqbb
 Installed-Size: 240
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist
@@ -237,7 +237,7 @@ Author: zqbb
 Package: cn.zqbb.fix120hz.obf
 Architecture: iphoneos-arm64e
 Version: 3.3.3-3
-Section: Hello系列
+Section: 性能与温控
 Maintainer: zqbb
 Installed-Size: 1216
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
@@ -260,7 +260,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64e
 Version: 1.6.1-5
-Section: zqbb Tweaks
+Section: 越狱工具
 Maintainer: zqbb
 Installed-Size: 10780
 Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_iphoneos-arm64e.deb
@@ -278,7 +278,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
 Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64e
 Version: 6.6.6-3
-Section: zqbb Tweaks
+Section: 键盘与输入
 Maintainer: zqbb
 Installed-Size: 11100
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -298,7 +298,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
 Package: cn.zqbb.hello.memorystatus
 Architecture: iphoneos-arm64e
 Version: 3.9.0-6
-Section: zqbb Tweaks
+Section: 破解与解锁
 Maintainer: zqbb
 Installed-Size: 11476
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
@@ -317,7 +317,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
 Package: cn.zqbb.hello.qactions
 Architecture: iphoneos-arm64e
 Version: 1.3.0-1
-Section: Tweaks
+Section: 锁屏与通知
 Maintainer: zqbb
 Installed-Size: 2480
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
@@ -336,7 +336,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.qactions
 Package: cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.0.0-5
-Section: zqbb Tweaks
+Section: 破解与解锁
 Maintainer: zqbb
 Installed-Size: 5488
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -355,7 +355,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 Package: cn.zqbb.holdcpu
 Architecture: iphoneos-arm64e
 Version: 2.3.5-5.mg1
-Section: zqbb Tweaks
+Section: 电池与充电
 Maintainer: zqbb
 Installed-Size: 3672
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
@@ -375,7 +375,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
 Package: com.000.themelab
 Architecture: iphoneos-arm64e
 Version: 1.7.4
-Section: 微信插件
+Section: 应用增强
 Maintainer: personal
 Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
 Filename: debs/com.000.themelab_1.7.4_iphoneos-arm64e.deb
@@ -391,7 +391,7 @@ Author: personal
 Package: com.000.themelab
 Architecture: iphoneos-arm64e
 Version: 1.7.5-2
-Section: 微信插件
+Section: 应用增强
 Maintainer: personal
 Depends: mobilesubstrate | org.coolstar.libhooker | org.coolstar.ellekit, firmware (>= 14.0)
 Filename: debs/com.000.themelab_1.7.5-2_iphoneos-arm64e.deb
@@ -407,7 +407,7 @@ Author: personal
 Package: com.000.themelab.old
 Architecture: iphoneos-arm64e
 Version: 1.7.4
-Section: 微信插件
+Section: 应用增强
 Maintainer: personal
 Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
 Filename: debs/com.000.themelab.old_1.7.4_iphoneos-arm64e.deb
@@ -423,7 +423,7 @@ Author: personal
 Package: com.0xkuj.speedads2k26
 Architecture: iphoneos-arm64e
 Version: 1.2.1-1
-Section: 工具
+Section: 性能与温控
 Maintainer: TLzypjy
 Depends: com.opa334.altlist, preferenceloader, mobilesubstrate | org.coolstar.libhooker | org.coolstar.ellekit, firmware (>= 15.0)
 Filename: debs/com.0xkuj.speedads2k26_1.2.1-1_iphoneos-arm64e.deb
@@ -439,7 +439,7 @@ Author: 0xkuj
 Package: com.Axs.snapper3
 Architecture: iphoneos-arm64e
 Version: 1.2.1
-Section: Tweaks
+Section: 主屏幕与图标
 Maintainer: Jonathan Winger-lang
 Installed-Size: 4148
 Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
@@ -458,7 +458,7 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
 Package: com.Axs.yuanjiao
 Architecture: iphoneos-arm64e
 Version: 1.8.6
-Section: 微信插件
+Section: 应用增强
 Maintainer: Axs
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.axs.yuanjiao_1.8.6_iphoneos-arm64e.deb
@@ -476,7 +476,7 @@ Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
 Package: com.axs.snapper3tag
 Architecture: iphoneos-arm64e
 Version: 5.2.0-326
-Section: 工具
+Section: 越狱工具
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1052
 Pre-Depends: rootless-compat (>= 0.9)
@@ -536,7 +536,7 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.jso
 Package: com.bvm.wuzeililiang
 Architecture: iphoneos-arm64e
 Version: 1.0.1-1
-Section: 工具
+Section: 破解与解锁
 Maintainer: BVN
 Installed-Size: 328
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -554,7 +554,7 @@ icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 Package: com.bvn.copyvault.rl
 Architecture: iphoneos-arm64e
 Version: 1.9.0k
-Section: 工具
+Section: 键盘与输入
 Maintainer: SquidForce, Backup
 Installed-Size: 6220
 Pre-Depends: rootless-compat(>= 0.9)
@@ -575,7 +575,7 @@ icon: https://huayuarc.github.io/icon/CopyVault@2x.png
 Package: com.bvn.squidforcecrack.rl
 Architecture: iphoneos-arm64e
 Version: 1.0.1-1
-Section: 工具
+Section: 越狱依赖
 Maintainer: BVN
 Installed-Size: 328
 Pre-Depends: rootless-compat(>= 0.9)
@@ -594,7 +594,7 @@ icon: https://huayuarc.github.io/icon/squidforcecrack.jpg
 Package: com.charlieleung.liquidify
 Architecture: iphoneos-arm64e
 Version: 1.3.8
-Section: Tweaks
+Section: 破解与解锁
 Maintainer: 一刀
 Installed-Size: 41273
 Pre-Depends: rootless-compat(>= 0.9)
@@ -613,7 +613,7 @@ Author: 一刀
 Package: com.charlieleung.liquidify.roothide
 Architecture: iphoneos-arm64e
 Version: 1.3.7-4
-Section: 系统美化
+Section: 界面美化
 Maintainer: 一刀
 Installed-Size: 40967
 Pre-Depends: rootless-compat(>= 0.9)
@@ -631,7 +631,7 @@ Author: 一刀
 Package: com.charlieleung.liquidify.rootless
 Architecture: iphoneos-arm64e
 Version: 1.3.8
-Section: Tweaks
+Section: 破解与解锁
 Maintainer: 一刀
 Installed-Size: 41014
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -649,7 +649,7 @@ Author: 一刀
 Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
 Version: 1.5.2
-Section: Tweaks
+Section: 破解与解锁
 Maintainer: 一刀
 Installed-Size: 55444
 Depends: firmware (>= 15.0),mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
@@ -667,7 +667,7 @@ Author: 一刀
 Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
 Version: 1.5.2
-Section: Tweaks
+Section: 破解与解锁
 Maintainer: 一刀
 Installed-Size: 55608
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
@@ -685,7 +685,7 @@ Author: 一刀
 Package: com.codex.ccplayer
 Architecture: iphoneos-arm64e
 Version: 1.7.226-1
-Section: 实用工具
+Section: 应用增强
 Maintainer: 夜辰
 Installed-Size: 2048
 Depends: firmware (>= 14.0), preferenceloader
@@ -702,7 +702,7 @@ Author: 夜辰
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
-Section: 工具
+Section: 越狱工具
 Maintainer: crctdd
 Installed-Size: 300
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
@@ -719,7 +719,7 @@ Author: crctdd
 Package: com.dao.apptools15
 Architecture: iphoneos-arm64e
 Version: 2.9.1
-Section: 嗨-付费
+Section: 破解与解锁
 Maintainer: aReo
 Depends: firmware (>=15.0), mobilesubstrate
 Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
@@ -737,7 +737,7 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.j
 Package: com.hx.120
 Architecture: iphoneos-arm64e
 Version: 2.0-1
-Section: Tweaks
+Section: 性能与温控
 Maintainer: TLzypjy
 Installed-Size: 168
 Depends: mobilesubstrate
@@ -754,7 +754,7 @@ Author: 半生年华
 Package: com.iosdump.appdata
 Architecture: iphoneos-arm64e
 Version: 2.7.5
-Section: Tweaks
+Section: 越狱工具
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
@@ -772,7 +772,7 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: Tweaks
+Section: 自动化与手势
 Maintainer: TLzypjy
 Installed-Size: 1066
 Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
@@ -790,7 +790,7 @@ Author: Kernelrw
 Package: com.layii.ccrnd
 Architecture: iphoneos-arm64e
 Version: 0.1.0
-Section: Tweaks
+Section: 控制中心
 Maintainer: LaYii
 Installed-Size: 344
 Depends: firmware (>= 14.0), preferenceloader
@@ -808,7 +808,7 @@ icon: https://huayuarc.github.io/icon/luzhi.jpg
 Package: com.liquidui.liquidui178
 Architecture: iphoneos-arm64e
 Version: 1.78
-Section: 微信插件
+Section: 应用增强
 Maintainer: TLzypjy
 Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
 Filename: debs/com.liquidui.liquidui178_1.78_iphoneos-arm64e.deb
@@ -824,7 +824,7 @@ Author: TLzypjy
 Package: com.liquidui.liquidui180
 Architecture: iphoneos-arm64e
 Version: 1.80
-Section: 微信插件
+Section: 应用增强
 Maintainer: TLzypjy
 Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
 Filename: debs/com.liquidui.liquidui180_1.80_iphoneos-arm64e.deb
@@ -840,7 +840,7 @@ Author: TLzypjy
 Package: com.liquidui.liquidui199
 Architecture: iphoneos-arm64e
 Version: 1.9.9
-Section: 微信插件
+Section: 应用增强
 Maintainer: TLzypjy
 Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
 Filename: debs/com.liquidui.liquidui199_1.9.9_iphoneos-arm64e.deb
@@ -856,7 +856,7 @@ Author: TLzypjy
 Package: com.liquidui.wechatglass
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: Tweaks
+Section: 应用增强
 Maintainer: TLzypjy
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.liquidui.wechatglass_1.81_iphoneos-arm64e.deb
@@ -873,7 +873,7 @@ Author: TLzypjy
 Package: com.minis.lockscreengradientclock
 Architecture: iphoneos-arm64e
 Version: 1.5.1
-Section: Tweaks
+Section: 锁屏与通知
 Maintainer: MoWang
 Installed-Size: 652
 Depends: mobilesubstrate, preferenceloader
@@ -899,7 +899,7 @@ Author: MoWang
 Package: com.mlgm.actra
 Architecture: iphoneos-arm64e
 Version: 1.0
-Section: Tweaks
+Section: 自动化与手势
 Maintainer: mlgm
 Installed-Size: 3552
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
@@ -918,7 +918,7 @@ Author: mlgm
 Package: com.mlgm.actra
 Architecture: iphoneos-arm64e
 Version: 1.2
-Section: Tweaks
+Section: 自动化与手势
 Maintainer: mlgm
 Installed-Size: 3844
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
@@ -937,7 +937,7 @@ Author: mlgm
 Package: com.rain.processmonitor
 Architecture: iphoneos-arm64e
 Version: 1.1.1-14+unlocked
-Section: Tweaks
+Section: 越狱依赖
 Maintainer: Rain
 Installed-Size: 1624
 Depends: mobilesubstrate, preferenceloader
@@ -954,7 +954,7 @@ Author: Rain
 Package: com.snapbackup
 Architecture: iphoneos-arm64e
 Version: 3.6.5
-Section: 工具
+Section: 越狱工具
 Maintainer: kanuo
 Installed-Size: 812
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -993,7 +993,7 @@ SileoDepiction: https://jimkanuo.github.io/apt-repo/depiction/com.snapbackup.jso
 Package: com.susudear.screencore
 Architecture: iphoneos-arm64e
 Version: 1.1.8
-Section: 分屏插件
+Section: 多任务与分屏
 Maintainer: SuSu
 Installed-Size: 2836
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
@@ -1011,7 +1011,7 @@ Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 Package: com.tsangbaby.kayoko
 Architecture: iphoneos-arm64e
 Version: 4.8
-Section: 工具
+Section: 键盘与输入
 Maintainer: Tsangbaby
 Installed-Size: 3156
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
@@ -1032,7 +1032,7 @@ Package: com.unknown.wuzeililiang
 Architecture: iphoneos-arm64e
 Version: 1.0
 Priority: optional
-Section: 工具
+Section: 破解与解锁
 Maintainer: Unknown <unknown@none.local>
 Installed-Size: 822
 Filename: debs/com.unknown.wuzeililiang_1.0_iphoneos-arm64e.deb
@@ -1048,7 +1048,7 @@ Name: 鱿鱼三件套通杀（免授权）
 Package: com.wcglass.free
 Architecture: iphoneos-arm64e
 Version: 3.2.1
-Section: 微信插件
+Section: 应用增强
 Maintainer: personal
 Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit
 Filename: debs/com.wcglass.free_3.2.1_iphoneos-arm64e.deb
@@ -1064,7 +1064,7 @@ Author: personal
 Package: com.wcglass.old
 Architecture: iphoneos-arm64e
 Version: 3.2.1
-Section: 微信插件
+Section: 应用增强
 Maintainer: personal
 Depends: firmware (>= 15.0), mobilesubstrate | org.coolstar.libhooker | ellekit
 Filename: debs/com.wcglass.old_3.2.1_iphoneos-arm64e.deb
@@ -1080,7 +1080,7 @@ Author: personal
 Package: com.wcliquidglass.free
 Architecture: iphoneos-arm64e
 Version: 2.0.3
-Section: 微信插件
+Section: 应用增强
 Maintainer: TLzypjy
 Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
 Filename: debs/com.wcliquidglass.free_2.0.3_iphoneos-arm64e.deb
@@ -1096,7 +1096,7 @@ Author: TLzypjy
 Package: com.wechat.liquidglass
 Architecture: iphoneos-arm64e
 Version: 3.8.0-4
-Section: Tweaks
+Section: 应用增强
 Maintainer: WeChatLiquidGlass
 Installed-Size: 90756
 Depends: mobilesubstrate
@@ -1113,7 +1113,7 @@ Author: Ashram
 Package: com.wkk.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 1.1-0-arm64e
-Section: Tweaks
+Section: 锁屏与通知
 Maintainer: wkk
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
@@ -1130,7 +1130,7 @@ Author: wkk
 Package: com.wkk.onestepx
 Architecture: iphoneos-arm64e
 Version: 1.1-0
-Section: 工具
+Section: 锁屏与通知
 Maintainer: wkk
 Installed-Size: 516
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 17.0)
@@ -1148,7 +1148,7 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 Package: com.zege.27safari
 Architecture: iphoneos-arm64e
 Version: 3.5.52
-Section: Tweaks
+Section: 界面美化
 Maintainer: 泽哥
 Installed-Size: 648
 Depends: mobilesubstrate
@@ -1167,7 +1167,7 @@ Author: 泽哥
 Package: com.zegeyoudaoli.home27
 Architecture: iphoneos-arm64e
 Version: 2.1.62
-Section: Tweaks
+Section: 主屏幕与图标
 Maintainer: ngkhoi&泽哥
 Installed-Size: 2337
 Depends: mobilesubstrate | ellekit, preferenceloader
@@ -1204,7 +1204,7 @@ Name: 弹幕助手 (Roothide)
 Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Maintainer: junhong
 Author: junhong
-Section: Tweaks
+Section: 应用增强
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Version: 2.1.0
@@ -1226,7 +1226,7 @@ Provides: im.mjh.danmutool.roothide
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64e
 Version: 0.1.93b
-Section: Tweaks
+Section: 性能与温控
 Maintainer: Ai
 Installed-Size: 5320
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader
@@ -1244,7 +1244,7 @@ icon: https://huayuarc.github.io/icon/LiquidAss.png
 Package: dylv.sbliquidglass
 Architecture: iphoneos-arm64e
 Version: 1.8
-Section: Tweaks
+Section: 界面美化
 Maintainer: MoWang
 Installed-Size: 4100
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader
@@ -1271,7 +1271,7 @@ Name: Doleo (Roothide)
 Description: Download and keep local DEB packages in Sileo.
 Maintainer: Junhong
 Author: Junhong
-Section: Tweaks
+Section: 越狱工具
 Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 1.0.4
@@ -1293,7 +1293,7 @@ Name: 闲鱼助手 (Roothide)
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Maintainer: junhong
-Section: Tweaks
+Section: 应用增强
 Architecture: iphoneos-arm64e
 Version: 3.3.3
 Installed-Size: 2764
@@ -1313,7 +1313,7 @@ Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 
 Package: net.limneos.limtools-roothide
 Version: 0.1-14
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Architecture: iphoneos-arm64e
 Filename: https://byg.iosios.net/debs/1433.deb
@@ -1333,7 +1333,7 @@ SHA256: 7e168ecef3684aac15211324792cd6d85cccc722d6cfb9bdff885a06e61d1a86
 
 Package: net.limneos.simpleactivationactions-roothide
 Version: 0.1
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm64e
@@ -1354,7 +1354,7 @@ SHA256: c30ea0f8bce9580b1811f7c3c41d97c210616d44b2d35451bdb788f89e379305
 Package: netskao.wechatpurifications
 Architecture: iphoneos-arm64e
 Version: 2026.04
-Section: 微信插件
+Section: 应用增强
 Maintainer: BigBoss
 Installed-Size: 23256
 Pre-Depends: rootless-compat(>= 0.9)
@@ -1387,7 +1387,7 @@ Description: 从虚拟权限插件独立出来的通知权限伪装插件
  即可生效，默认伪装已开启通知权限，无需配置。
 Maintainer: Junhong
 Author: Junhong
-Section: Tweaks
+Section: 锁屏与通知
 Depends: firmware (>= 15.0)
 Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
 Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
@@ -1408,7 +1408,7 @@ Homepage: https://tongzhi.weiaifadian.com/
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
-Section: Tweaks
+Section: 越狱工具
 Maintainer: CyPwn
 Installed-Size: 1060
 Pre-Depends: rootless-compat (>= 0.9)

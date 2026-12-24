@@ -1,6 +1,6 @@
 Package: byg.iosios.net.1a1.rootful
 Version: 1.4.1
-Section: 杂七杂八
+Section: 系统增强
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -20,7 +20,7 @@ SHA256: aec9c42b7e36d397a6d6ed05e25c795d05a3eb6b73a36761b3a6a791962045ed
 
 Package: byg.iosios.net.1aaa1.1aaa3
 Version: 1.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -40,7 +40,7 @@ SHA256: 6622f49539205a4a44bfaa68556e452683c18658783715992b49f9a7bf75287e
 Package: byg.iosios.net.DouTu
 Version: 3.1-0
 Priority: optional
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -59,7 +59,7 @@ SHA256: a6c640dc6381eb8fdb80b93d54da4d1431bfd4f62da134d3414015d6fa66902d
 
 Package: byg.iosios.net.HBWechatHelper
 Version: 1.8.2
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -79,7 +79,7 @@ SHA256: efe3e93c2a1facb06b5b44d28ef3e7525426e651f0b4f75397bbe1234b624a26
 Package: byg.iosios.net.MiYou
 Version: 3.9-3
 Priority: optional
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -98,7 +98,7 @@ SHA256: d49011c204173361fd66b945656eb7a58f2a1e3f0ab2e9db3db88c053b33cd35
 
 Package: byg.iosios.net.MikotoHelper.rootful
 Version: 1.3.6
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Conflicts: MikotoHelper
@@ -120,7 +120,7 @@ SHA256: d5ea897c27f7ad912b20d9bdd078e3740881a068d76901f58e3d4955069f09f5
 
 Package: byg.iosios.net.MisakaHelper
 Version: 2.1-0
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -140,7 +140,7 @@ SHA256: 1edc43727e210d74d6c179cbdffa9510fe5d5be887e75ba1c1ae3c874d46d72c
 Package: byg.iosios.net.StormSniffer.rootfull
 Version: 0.1-1
 Priority: optional
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -160,7 +160,7 @@ SHA256: 9e1137f1bedb1c28b8cafba7870106d1d2586bcdf514e8f90af68c1945388d9d
 Package: byg.iosios.net.Surge5Patch.rootfull
 Version: 0.5.2
 Priority: optional
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -179,7 +179,7 @@ SHA256: 3edb34d9461c71c76dd68fc6ea153a2480b1bf1feae0fc37e8fb54ce3559d57b
 
 Package: byg.iosios.net.ThemePro.rootful
 Version: 2.4.5
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Conflicts: ThemePro
@@ -221,7 +221,7 @@ SHA256: 9aa8564677ce0b60d05ded6d4ab4e0258599c062048dd5de77e86c4b9e9ccee7
 
 Package: byg.iosios.net.adsspee
 Version: 1.1.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, com.spark.libsparkapplist, preferenceloader
 Conflicts: com.yourepo.lenglengyu.adsspeed
@@ -263,7 +263,7 @@ SHA256: f0f76baaf65b7abf33b5c2a6b4d1830f94dd224d4fe6089bd79b861f9dd2142b
 
 Package: byg.iosios.net.aimpro.rootfull
 Version: 1.0.3
-Section: 杂七杂八
+Section: 锁屏与通知
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 13.0), preferenceloader, ws.hbang.common (>= 1.14), com.spark.libsparkcolourpicker
 Conflicts: com.laughingquoll.watermelon, com.laughingquoll.watermelon.beta, moe.absolucy.lucient, moe.absolucy.lucient.trial, org.coolstar.ventana-modern, xyz.royalapps.jellyfish, hi.my.name.is.ubik.kalm, love.litten.diary, com.eliofegh.tulipe, com.ali.aim, com.icraze.nexus
@@ -284,7 +284,7 @@ SHA256: 9daf5fc18f8af01462f78e004f6df10f3a843c9fbb5d6e12cf92d499d3e3fc7d
 
 Package: byg.iosios.net.airaw.rootful
 Version: 1.6.1
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), ws.hbang.common
 Architecture: iphoneos-arm
@@ -324,7 +324,7 @@ SHA256: 77de32a5d240c2f2122810fcce68fb1af8b26ec2a2a4d7c74319140c9ce64cfc
 
 Package: byg.iosios.net.alipaysteps
 Version: 1.3-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 9.0), mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -364,7 +364,7 @@ SHA256: 452615fb03cb7d0f001a0ba16e7f6dc1202eedfad6c016463e56a3a4a2263470
 
 Package: byg.iosios.net.alyphooks
 Version: 1.1-5
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 11.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -483,7 +483,7 @@ SHA256: 80c5f22dc06fd39f930510eeab1c756133d637a47e619c7fa7ed384d5ed7a255
 
 Package: byg.iosios.net.awemepurification
 Version: 3.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 11.0)
 Architecture: iphoneos-arm
@@ -503,7 +503,7 @@ SHA256: bf4ee38ce02dfb769cd934764d243000f282128b408899a7e50a89d72f3dd573
 
 Package: byg.iosios.net.awemepurification.neverupdate
 Version: 2.3-4
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 9.0)
 Replaces: netskao.awemepurification
@@ -524,7 +524,7 @@ SHA256: aaf16dfa3dc8de8bd8f72b471ecd0588c2e5d8c7486ec79116e7a444cefb1193
 
 Package: byg.iosios.net.badgebar
 Version: 1.3.7
-Section: 杂七杂八
+Section: 主屏幕与图标
 Maintainer: 搬运工
 Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.14), ws.hbang.alderis (>= 1.1)
 Conflicts: me.conorthedev.pastel, me.conorthedev.dotto+
@@ -585,7 +585,7 @@ SHA256: 6748cc1a92072350db9548132d7ab7f308cf2011b18c0afddf16ea98fb8e6384
 
 Package: byg.iosios.net.bdwphooks
 Version: 1.1-7
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 11.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -605,7 +605,7 @@ SHA256: b41be7b3c3986a9628c28a529f377b54cfb8926663263e0bbdf394c809d220f8
 
 Package: byg.iosios.net.bigsurcenter.rootfull
 Version: 1.2.3k
-Section: 杂七杂八
+Section: 控制中心
 Maintainer: 搬运工
 Depends: mobilesubstrate, ws.hbang.common (>= 1.11), preferenceloader, com.opa334.ccsupport, com.rpetrich.rocketbootstrap (>= 1.0.6), ws.hbang.alderis (>= 1.1)
 Architecture: iphoneos-arm
@@ -625,7 +625,7 @@ SHA256: 2c6d88a189cc7fbff766d2ca048fe3b000e40f16c14810248e4805fa72d59e42
 
 Package: byg.iosios.net.bilibilipure
 Version: 1.2-6
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 9.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -665,7 +665,7 @@ SHA256: 7df0041e203a050759d936f2915b0e3c49f8fb822863cbcf9d4d60cabf52e891
 
 Package: byg.iosios.net.caperfhud1
 Version: 0.0.1
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Architecture: iphoneos-arm
 Filename: https://byg.iosios.net/debs/594.deb
@@ -705,7 +705,7 @@ SHA256: d5c5c9cc39f08687af33983b40563998b87dfeda60b736d536ea371f1fde4f10
 
 Package: byg.iosios.net.crane.rootfull
 Version: 1.3.11-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>=11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.5), com.opa334.libsandy, com.opa334.libundirect (>=1.1.4) | firmware (<<14.0)
 Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
@@ -726,7 +726,7 @@ SHA256: fddb8b80c05a7f4781e8bf390663d1ec5e13272f9b00a8474039d33d61d06db3
 
 Package: byg.iosios.net.dbnoads
 Version: 1.1-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 11.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -766,7 +766,7 @@ SHA256: 824ce457aa8f4cb12d8900926e0f11ccb20d8a6d464fd1e76ec874b2b91bc890
 
 Package: byg.iosios.net.disabletestflightblock
 Version: 1.1-3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 9.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -824,7 +824,7 @@ SHA256: b44267553f351d151d29911e78e562e953eda038802dff8ea9d68b0a7bcf48d1
 
 Package: byg.iosios.net.dumpapp.wechat
 Version: 2.0.4
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 12.0)
 Architecture: iphoneos-arm
@@ -864,7 +864,7 @@ SHA256: 58e33dfdeddddaaff09bc5b34636327282583f2310ae4eb991e93ee797423ea3
 
 Package: byg.iosios.net.dyhook.rootful
 Version: 2.0.8+8
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -884,7 +884,7 @@ SHA256: 261eb2445d79d9eccde355e0fa6d9ca8a8ff87e68e24162474f1428d79b7ae07
 
 Package: byg.iosios.net.fakemodel
 Version: 1.1-9
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 10.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm
@@ -905,7 +905,7 @@ SHA256: 3350cec6c72f62cfde6e27944cd0e381657893821852797deecf47fff776f6c6
 
 Package: byg.iosios.net.filzacrack
 Version: 1.1-8
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, com.tigisoftware.filza64bit
 Architecture: iphoneos-arm
@@ -947,7 +947,7 @@ SHA256: 9097030c17016aa64e1fac1095ee8ea6f7433d82e844e70b16185b17e9398313
 
 Package: byg.iosios.net.gaodehook.rootful
 Version: 1.0.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -967,7 +967,7 @@ SHA256: 009f85cc955622ae3eedfc6d9f631864c48595f489992dc13d8aedeaf7c9bf41
 
 Package: byg.iosios.net.instagramnoads
 Version: 1.3-5
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 13.4), mobilesubstrate
 Architecture: iphoneos-arm
@@ -985,7 +985,7 @@ SHA256: 997df29f51665406f920ca540db514eabe81d9ec309745b7384c93df3be9e53e
 
 Package: byg.iosios.net.iridium
 Version: 1.2.15-REL-1669371195
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Pre-Depends: firmware (>= 13.0)
 Conflicts: wiki.qaq.ir
@@ -1005,7 +1005,7 @@ SHA256: 9c3457df305e741bbe83285ceba8af67d0ea1745e5dcd1eb9d5b00f574c9d97e
 
 Package: byg.iosios.net.jade.rootfull
 Version: 1.0
-Section: 杂七杂八
+Section: 控制中心
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.ccsupport, com.mrgcgamer.libgcuniversal, preferenceloader, firmware (>= 15.0)
 Architecture: iphoneos-arm
@@ -1025,7 +1025,7 @@ SHA256: 462fe033331074cd3a29532f7511d023076f015b8005e06b5f30fc3204e5c656
 
 Package: byg.iosios.net.kshook.rootful
 Version: 1.0.4
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1045,7 +1045,7 @@ SHA256: 20a9498d90f6feed07274aba6469880806385809d008165acd1697431e505a87
 
 Package: byg.iosios.net.kwyycrack
 Version: 1.4-6
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 11.0)
 Architecture: iphoneos-arm
@@ -1086,7 +1086,7 @@ SHA256: 01022cb7fd31eaa715663d8fd04e013568a616084b28c6d2d4f3b19bc5e6a93b
 
 Package: byg.iosios.net.net.easemusichook
 Version: 1.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1126,7 +1126,7 @@ SHA256: 9c97537551f32a5e3bc5850f62a9121d819ce9edab0d9a5eb94bc26505503628
 
 Package: byg.iosios.net.onesettings.xina
 Version: 2.0.3
-Section: 杂七杂八
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000), com.mrgcgamer.libgcuniversal, preferenceloader
 Conflicts: com.shepgoba.settingswidgets, com.creaturecoding.shuffle
@@ -1148,7 +1148,7 @@ SHA256: fd363bb3564d40ab8a07388a003203935db795a8897a65bd8be1bce7f2e11dc2
 Package: byg.iosios.net.pkc.rootfull
 Version: 0.7-3
 Priority: optional
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 5.0)
 Architecture: iphoneos-arm
@@ -1167,7 +1167,7 @@ SHA256: 386b8cc612483689a463cb8e84100de9408af20979373fa95340556a89842988
 
 Package: byg.iosios.net.ppxnoads
 Version: 1.4-9
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 10.0)
 Architecture: iphoneos-arm
@@ -1226,7 +1226,7 @@ SHA256: c40246ea2db7012afe2ba0c425665d145a0079d15669a2216ae6e1ae57c305c3
 
 Package: byg.iosios.net.qqhook.rootful
 Version: 1.1.5
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1246,7 +1246,7 @@ SHA256: 5db31f44cae4d761c198e602905fdeb166ac6901b06fe3c6e990f59ba719c520
 
 Package: byg.iosios.net.qqpurification
 Version: 2.3-3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 12.2)
 Architecture: iphoneos-arm
@@ -1286,7 +1286,7 @@ SHA256: df8690782ad8c35d8bcb8f4f8dd3bb0724d4dd926240a00cfb64fd6fe29b3a3b
 
 Package: byg.iosios.net.redbag
 Version: 2.3.0
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 8.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1306,7 +1306,7 @@ SHA256: c517e901a470ba6a885bfddd9ea367927e88064851ca443862bd27ec29599ee2
 
 Package: byg.iosios.net.replaced.rootful
 Version: 1.0
-Section: 杂七杂八
+Section: 锁屏与通知
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 15.0)
 Architecture: iphoneos-arm
@@ -1364,7 +1364,7 @@ SHA256: 58125833ed440a04b52d495a11e2a4ffc2a7e7bbc95c2a89d2da5eeb4afd1289
 
 Package: byg.iosios.net.sogouinput
 Version: 0.0.1-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1422,7 +1422,7 @@ SHA256: 50aa3c19014117c303db089c5a1bf4aff3d9f7bd73dde0187a846cf42a51768b
 
 Package: byg.iosios.net.tiktokhooks
 Version: 1.1-4
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 9.3)
 Architecture: iphoneos-arm
@@ -1440,7 +1440,7 @@ SHA256: ac3184cc7aace599c1391cad8c7b65367ba6d049a033e4ebec5d055d845fbb15
 
 Package: byg.iosios.net.trollstore.rootfull
 Version: 2.0.15
-Section: 杂七杂八
+Section: 越狱工具
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -1460,7 +1460,7 @@ SHA256: 2ee4402109f79a6f3611bf650d28967466632bb128ffa7ed1496e9f09d684795
 
 Package: byg.iosios.net.twitternoads
 Version: 1.4-5
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 14.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1478,7 +1478,7 @@ SHA256: cb922a9e1d2506b41ce66989ec2d48b227a86b9ec3fa34c12197dc56960335df
 
 Package: byg.iosios.net.vcam.rootful
 Version: 1.0.0-18+debug
-Section: 杂七杂八
+Section: 相机与相册
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1498,7 +1498,7 @@ SHA256: 7a4efa8f57f5d298f2258265ca5e16e88a7ac39a04de6cff679e46fe40b84fda
 
 Package: byg.iosios.net.vicwechat
 Version: 2.1-8
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1517,7 +1517,7 @@ SHA256: c423ec469f5d34be1e6dc5551718634c8b2b3ca9417b1b48c76923d3d389dc61
 
 Package: byg.iosios.net.wechatiphonehelper
 Version: 1.5-9
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1536,7 +1536,7 @@ SHA256: ffd8632d04bdf4490e24974a57a9010b6903eaf4650bad323c5f6141915df897
 
 Package: byg.iosios.net.wechatpure.forever
 Version: 2.2-3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 12.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: netskao.wechatpurification
@@ -1556,7 +1556,7 @@ SHA256: d37c2a6c9d9a8e38a0abc4455e3ea58e8400c00790fc5de0cd9d793c5274b5be
 
 Package: byg.iosios.net.wechatpurification
 Version: 4.2-6.3
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 12.0)
 Conflicts: netskao.wechatpurification
@@ -1597,7 +1597,7 @@ SHA256: 454c0de4825b965284a51621a5d839ea4fe1fbe2d6b2132e9a17997a97de8a34
 
 Package: byg.iosios.net.wechatvfa
 Version: 1.0.4-2+debug
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -1617,7 +1617,7 @@ SHA256: b37b22948c0dc70daa65334bacafba21133a6071fb0ca844f0a6207e5129cc5c
 
 Package: byg.iosios.net.weibonoads
 Version: 1.9-1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 10.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1635,7 +1635,7 @@ SHA256: 839ff455e834179833a973739118f1d5c24cee10c2251da8ba695fd24f06360a
 
 Package: byg.iosios.net.weibooverseasnoads
 Version: 1.1-8
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 10.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1653,7 +1653,7 @@ SHA256: d50776578cabc48ac7fb409a9f0e845dfb2b20473be5e373cedd106b1ed76f7a
 
 Package: byg.iosios.net.weiphonenoads
 Version: 0.0.5
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -1674,7 +1674,7 @@ SHA256: f3c110bec57166880a48c14285398b07cb89293cfc6ba6a3e307542958d68ebd
 Package: byg.iosios.net.wxpyqsp
 Version: 0.1-1
 Priority: optional
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Conflicts: apt.cydiakk.wxqunzhuziyon
@@ -1695,7 +1695,7 @@ SHA256: 04fd4868381b02a98e0cf80d5a3e71a213a2d68244045edb5bd620b8e0fd4b92
 
 Package: byg.iosios.net.wyynoad
 Version: 1.1.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -1736,7 +1736,7 @@ SHA256: 1208aa047477c61cdd4d172d6be704bc335efdca1c28dd796ff642eb1278af55
 
 Package: byg.iosios.net.xhshook.rootful
 Version: 1.1.3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1756,7 +1756,7 @@ SHA256: 53cfe01fa91fc49fa92a5cec6e851ea88cce93b8fcac1ac044f9cb522d880de0
 
 Package: byg.iosios.net.xiaoxiaole
 Version: 1.117.247-3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 9.0), mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1774,7 +1774,7 @@ SHA256: f04492c2b9a1b0e629cfb8c41818ccef29790ab0bf3a2519e68aa5e4d585ef49
 
 Package: byg.iosios.net.xingtu.rootful
 Version: 0.0.1-7+debug
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1812,7 +1812,7 @@ SHA256: 3836eb17406339ac899a049204413af03d2d433625c936f5733c71f818c69255
 
 Package: cn.tinyapps.rst
 Version: 2.3
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 5.1), mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1836,7 +1836,7 @@ SHA256: 7b91be2193d09c48222637aba3a7d6c42cad828ddf1bba0370a8334c27d8dea0
 Package: com.25mao.videos.rootfull
 Version: 0.1-1
 Priority: optional
-Section: 微信插件
+Section: 应用增强
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1855,7 +1855,7 @@ SHA256: ecaf6b07d3ae77657ce3c5c078e20995e7cd2e65caf231ecafbcec2b1268f348
 
 Package: com.apper.neigou
 Version: 0.0.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1874,7 +1874,7 @@ SHA256: 7abf77280cfd01223ce38d513e02bb6365e9a0a7edfdaca64d2dc31111ceac70
 
 Package: com.apper.nicetg
 Version: 0.0.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1893,7 +1893,7 @@ SHA256: 159399c3cc8af50a2587053632f255a77f3f5fe23d4dcf3cfb474f0470d61a04
 
 Package: com.apper.shayu
 Version: 0.0.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1912,7 +1912,7 @@ SHA256: a704ea89b79ab270097919f63d67a2c53397d082d6ae8fb0fce4fd6cf75ab5cd
 
 Package: com.apper.wf
 Version: 0.0.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -1932,7 +1932,7 @@ SHA256: 6c0a584980c624669db590f23a95ef119586bf4a25342eeca5498a1b92cdba7f
 Package: com.hk.QQanitiRecallHook
 Version: 1.2
 Priority: optional
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 5.0), mobilesubstrate
 Architecture: iphoneos-arm
@@ -1950,7 +1950,7 @@ SHA256: aedf8c2d9d1370ab09493f96a51403e4a8f1c4038d0e1f13e913129d55b31374
 
 Package: com.hk.aysxhack
 Version: 1.0-1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Conflicts: com.cydiabc.aiyueshuxianghack, com.hk.ifthook
@@ -1988,7 +1988,7 @@ SHA256: 38caabb191bb56b8420d4e730f3bec1ef3e4c1d5fe8bc62d7ec5b0d3cfe0f7ee
 
 Package: com.hk.cracktool4.cn
 Version: 4.0~beta
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: firmware (>= 12.0),mobilesubstrate (>= 0.9.5000)
 Conflicts: com.carck.cracktool4.cn, com.crak.cracktool4.cn
@@ -2008,7 +2008,7 @@ SHA256: 59e38cdf0ce1438c17de5fa4b5d8135d9760c3f36782669bd1e261bf97a151a6
 
 Package: com.hk.cydown.new
 Version: 7.1.2-1
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: coreutils-bin, coreutils, mobilesubstrate, preferenceloader
 Conflicts: com.julioverne.cydown, com.crack.cydown.cn, com.hk.cydown.all
@@ -2027,7 +2027,7 @@ SHA256: 5b4610a121c1ea57e66900b54f26e8265d1319669407c57ec6120e18ef5fb507
 
 Package: com.hk.julioverne.cracktool4
 Version: 4.0~beta9e
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: sed, shell-cmds, system-cmds, uikittools (>= 1.1.4), coreutils-bin, coreutils, odcctools
 Architecture: iphoneos-arm
@@ -2046,7 +2046,7 @@ SHA256: b3d5dfcb161fef5c650477f0c58e65f213680420313ddcc2e43a7842179c0a88
 Package: com.hk.limneosos
 Version: 2.0.2-1
 Priority: optional
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Conflicts: github.io.gfp.limneosos, ru.rejail.limneosos, netskao.limneoscrack, com.cydiabc.limneoshelper
@@ -2065,7 +2065,7 @@ SHA256: ecf024319b15b8a1d0f1a4e269640b07e692a79833dbe01091bbcca1c898e961
 
 Package: com.hk.rejail.dleasy
 Version: 2.12.9k
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, preferenceloader, com.rpetrich.rocketbootstrap
 Conflicts: ru.rejail.dleasy, com.hk.yaodao.dleasy.cn, me.ahmedBafkir.dleasy
@@ -2084,7 +2084,7 @@ SHA256: 32cb8b70cd9f9ef4f06a586bc0ee566a47f3d6ddae04bca43c1299175cc0e4d2
 
 Package: com.lenglengyu.killads
 Version: 1.0.4
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
@@ -2121,7 +2121,7 @@ SHA256: 1224ecd6e227f520b7ca48868c0bba394b5349392e87237d05b5f93c480020e3
 
 Package: com.lenglengyu.shortvideodl
 Version: 1.7.1
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.yourepo.lly.awe, com.lenglengyu.dyhsb, com.lenglengyu.ksjsb, com.lenglengyu.qmxsp, com.lenglengyu.wsqsy, com.lenglengyu.wxgzh, com.lenglengyu.miaopai, com.lenglengyu.ppdgx, com.lenglengyu.qutoutiao, com.lenglengyu.pddsavevideo
@@ -2211,7 +2211,7 @@ SHA256: e798fb8db13ec8bf78f3dc9dd30f508e1e66c7c44ee3dc56fffc672411be3655
 
 Package: com.niceios.nicehelper
 Version: 4.8-6
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Architecture: iphoneos-arm
 Filename: https://byg.iosios.net/debs/100.deb
@@ -2229,7 +2229,7 @@ SHA256: 26d7f8956f39161c03d4ff8edc5584376d07d94482a1fe182dafbae6e2b65ad8
 
 Package: com.wangyou.tigong
 Version: 1.0.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -2342,7 +2342,7 @@ SHA256: 246daaedb9c51074a43547b49dc04e2d89ad1add87a5dbf1bebb37a0a3a673e3
 
 Package: mix
 Version: 1.0
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm
@@ -2360,7 +2360,7 @@ SHA256: ae04ab5d203225d4c3636e37918713b24260f548aa0be9ef08693dbeb1dfd5b4
 
 Package: netskao.jxboxcrack
 Version: 1.1-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 14.0)
 Architecture: iphoneos-arm
@@ -2376,7 +2376,7 @@ MD5sum: a1848cdfcdf1d837a94a657d3aa8dadd
 
 Package: netskao.kanoads
 Version: 1.1-2
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: firmware (>= 11.0), mobilesubstrate
 Conflicts: netskao.kanosplash
@@ -2393,7 +2393,7 @@ MD5sum: d0d08d410b767e4da82eef7bea9b7a0e
 
 Package: netskao.kwctcrack
 Version: 1.1-4
-Section: 软件破解
+Section: 破解与解锁
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 10.0)
 Architecture: iphoneos-arm
@@ -2409,7 +2409,7 @@ MD5sum: 665341f7c1455e0b9861fd632b2db80e
 
 Package: netskao.limneoscrack
 Version: 1.1-3
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: mobilesubstrate, firmware (>= 10.0)
 Architecture: iphoneos-arm
@@ -2468,7 +2468,7 @@ SHA256: a3cc3d01efced423fa9a4b711dfbf26373a6d2797780cc788c776aa3311655d2
 
 Package: org.mr.unsubs
 Version: 0.0.6
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Architecture: iphoneos-arm
 Filename: https://byg.iosios.net/debs/164.deb
@@ -2486,7 +2486,7 @@ SHA256: 2d26a7632e6e96e2e8f1ba9bc9381a48b03274c3ccb2e5d7b1226f79ae3bff3f
 
 Package: ws.hbang.alderis
 Version: 1.2
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: 搬运工
 Depends: firmware (>= 12.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), uikittools
 Conflicts: org.thebigboss.libcolorpicker, me.nepeta.libcolorpicker
@@ -2508,7 +2508,7 @@ SHA256: 798bb401608430a3d25dc4c30445fdcf709f00b5c7ad4f86ddf3bef0c3d35137
 
 Package: xyz.itznebbs.libnebbs
 Version: 1.6
-Section: 插件依赖
+Section: 越狱依赖
 Maintainer: ItzNebbs
 Architecture: iphoneos-arm
 Filename: https://byg.iosios.net/debs/736.deb
