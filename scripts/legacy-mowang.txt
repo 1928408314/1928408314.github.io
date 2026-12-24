@@ -5354,50 +5354,6 @@ Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
 Name: Disable CallPoP
 Author: crctdd
 
-Package: im.mjh.doleo
-Name: Doleo
-Description: Download and keep local DEB packages in Sileo.
-Maintainer: Junhong
-Author: Junhong
-Section: Tweaks
-Icon: https://apt.mjh.im/assets/im.mjh.doleo/icon.png
-Architecture: iphoneos-arm64
-Version: 1.0.4
-Installed-Size: 1008
-Filename: https://apt.mjh.im/pkg/e3830a2bdab2/Doleo_1.0.4_arm64.deb
-Size: 241674
-MD5sum: 3e63e8e78b9683c0d6a6410e7eded220
-SHA1: c0ece18a8adf925e1f4be5a4c57a23d71887c508
-SHA256: e3830a2bdab2cae5e277e2c033fe793dd4b918f9b55819bb558e01e43e58ea1b
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.html?v=eb5f01c2fe2f
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
-Icon: https://apt.mjh.im/assets/im.mjh.doleo/icon.png
-Depends: firmware (>= 15.0), mobilesubstrate, dpkg
-Homepage: https://5hux1n.github.io/Doleo/
-
-Package: im.mjh.doleo.roothide
-Name: Doleo (Roothide)
-Description: Download and keep local DEB packages in Sileo.
-Maintainer: Junhong
-Author: Junhong
-Section: Tweaks
-Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
-Architecture: iphoneos-arm64e
-Version: 1.0.4
-Installed-Size: 1008
-Filename: https://apt.mjh.im/pkg/9f45f92870db/Doleo_1.0.4_arm64e.deb
-Size: 241568
-MD5sum: 89bef34efce027a460b3fa00b04fcb3a
-SHA1: 48602daddfcd2a58e856d0a7e85db89be2c75388
-SHA256: 9f45f92870db2c43308f8df51e91000e815b90758e12f2b1bafe0572504e92bb
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.roothide.html?v=4042927fcf89
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
-Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
-Depends: firmware (>= 15.0), mobilesubstrate, dpkg
-Homepage: https://5hux1n.github.io/Doleo/
-
 Package: com.touchWorld.doubanTweak
 Architecture: iphoneos-arm
 Version: 1.2.0
@@ -13850,100 +13806,6 @@ Name: 键盘特效
 Author: 航
 icon: https://huayuarc.github.io/icon/keyboardeffects.png
 
-Package: danmutool
-Name: 弹幕助手
-Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
-Maintainer: junhong
-Author: junhong
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64
-Version: 2.1.0
-Installed-Size: 1520
-Icon: https://apt.mjh.im/assets/danmutool/icon.png
-Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=be5c749d6e40
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
-Filename: https://apt.mjh.im/pkg/2e5a7e0b7199/danmutool_2.1.0_iphoneos-arm64.deb
-Size: 387686
-MD5sum: af359e87e8f0a4865e7f39d4bb0dcb64
-SHA1: 31382ae873e712bcf2f802586ed612e3c1f67d7e
-SHA256: 2e5a7e0b7199f18b3f9291ebaa01cf4bab686d70db6881f7365f968537b2dd4f
-Homepage: https://dmzs.weiaifadian.com/
-Conflicts: im.mjh.danmutool
-Replaces: im.mjh.danmutool
-Provides: im.mjh.danmutool
-
-Package: danmutool.roothide
-Name: 弹幕助手 (Roothide)
-Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
-Maintainer: junhong
-Author: junhong
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 2.1.0
-Installed-Size: 1536
-Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=d06bf9c53c9a
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
-Filename: https://apt.mjh.im/pkg/f9082c0a30aa/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
-Size: 391368
-MD5sum: 1bca7301fa3f25ecb3c333706a6209ad
-SHA1: 5519f1921e95e53b28dc5f73c9c0cdcb4769efd4
-SHA256: f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf
-Homepage: https://dmzs.weiaifadian.com/
-Conflicts: im.mjh.danmutool.roothide
-Replaces: im.mjh.danmutool.roothide
-Provides: im.mjh.danmutool.roothide
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 3.3.3
-Installed-Size: 2764
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Homepage: https://xianyu.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ffd0f182b453
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ae1bbabe7376
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ae1bbabe7376
-Filename: https://apt.mjh.im/pkg/8701c0fd86a5/%E9%97%B2%E9%B1%BC%E5%8A%A9%E6%89%8B_3.3.3_rootless.deb
-Size: 925574
-SHA256: 8701c0fd86a51ce5b6145d1e4b2cd05915fff3d8cfc17c526f6efce2781170c0
-SHA1: f39fb12bae0f2fdd6a8e25464697371e49dcf4be
-MD5sum: 7c9da75b4294aa43e67a5c54eef7261a
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-
-Package: im.mjh.xianyuadblock.roothide
-Name: 闲鱼助手 (Roothide)
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 3.3.3
-Installed-Size: 2764
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
-Homepage: https://xianyu.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=a2c36d5396db
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3018f3301aa0
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3018f3301aa0
-Filename: https://apt.mjh.im/pkg/5d06749c55fa/%E9%97%B2%E9%B1%BC%E5%8A%A9%E6%89%8B_3.3.3_roothide.deb
-Size: 927082
-SHA256: 5d06749c55fafa3845cc8d8d4ef954bf58a5aca1b9ff51731976e255fea9a4e8
-SHA1: 7a9a66fca7cfcbd79cebd7f219e8953c182802dc
-MD5sum: cd43f0c83c3888af83d9c45e4d8a6faa
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-
 Package: byg.iosios.net.autotouch
 Architecture: iphoneos-arm64e
 Version: 8.0.11k
@@ -21452,48 +21314,6 @@ Description: 设置插件与应用分类、自定义名称、全局壁纸和首�
 Name: 设置插件收纳
 Author: MoWang
 
-Package: fanqiefn
-Name: 番茄净化
-Maintainer: junhong
-Author: junhong
-Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
-Homepage: https://fanqie.weiaifadian.com
-Architecture: iphoneos-arm64
-Version: 3.5.3
-Installed-Size: 5656
-Filename: https://apt.mjh.im/pkg/80bcffda22fb/fanqiefn_3.5.3_arm64.deb
-Size: 2453752
-MD5sum: 3b1ddb9a5b3aa1b13a0a53c88bd8bc24
-SHA1: 9b5a77f3d8ded354bd92f84a518e23b39bdada3a
-SHA256: 80bcffda22fbed65ad1061017aff06ba4dfe0411bff742cd526c9c8d00446f0b
-Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=7b765faec1ac
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
-Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
-
-Package: hongguofn
-Name: 红果净化
-Maintainer: Junhong
-Author: Junhong
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 2.2.13
-Installed-Size: 16112
-Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
-Filename: https://apt.mjh.im/pkg/57c21137f468/%E7%BA%A2%E6%9E%9C%E5%87%80%E5%8C%96_2.2.13_rootless.deb
-Size: 8173782
-MD5sum: cac7362e3be4b7cb63d48528abc60526
-SHA1: be922d8a57d7ffe8e0232e63c6d2965dce395373
-SHA256: 57c21137f468b1ab8a9c0d33ee222044935d8974d70da12b323a8a8c431ce23b
-Depends: firmware (>= 15.0), mobilesubstrate
-
 Package: com.mlgm.idata
 Architecture: iphoneos-arm64
 Version: 1.2.1
@@ -26113,66 +25933,6 @@ Description: 输入法自定义优化 —— 微信键盘与系统原生键盘�
 Name: 输入法自定义优化
 Author: wacljcr
 
-Package: spoofnotify
-Name: 通知权限伪装
-Description: 从虚拟权限插件独立出来的通知权限伪装插件
- 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
- App 正常开启通知权限时不会被拦截，通知提醒正常放行。
- .
- 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
- .
- 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
- 即可生效，默认伪装已开启通知权限，无需配置。
-Maintainer: Junhong
-Author: Junhong
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
-Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
-Architecture: iphoneos-arm64
-Version: 1.0.2
-Installed-Size: 300
-Filename: https://apt.mjh.im/pkg/spoofnotify-1.0.2/SpoofNotify_1.0.2_arm64.deb
-Size: 36646
-MD5sum: f2c442b8e1183057234a97d1c0ef3945
-SHA1: e40f23f9191143047099ec188da7e56626163021
-SHA256: 439cda8717aec660983a5cda5d4842e06e73219004b3a1aee8f22fe75812b807
-Depiction: https://apt.mjh.im/depiction/web/spoofnotify.html?v=1f14a4b1f9ea
-SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
-ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
-Icon: https://apt.mjh.im/assets/spoofnotify/icon.png
-Homepage: https://tongzhi.weiaifadian.com/
-
-Package: spoofnotify.roothide
-Name: 通知权限伪装 (Roothide)
-Description: 从虚拟权限插件独立出来的通知权限伪装插件
- 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
- App 正常开启通知权限时不会被拦截，通知提醒正常放行。
- .
- 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
- .
- 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
- 即可生效，默认伪装已开启通知权限，无需配置。
-Maintainer: Junhong
-Author: Junhong
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
-Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
-Architecture: iphoneos-arm64e
-Version: 1.0.2
-Installed-Size: 300
-Filename: https://apt.mjh.im/pkg/spoofnotify-1.0.2/SpoofNotify_1.0.2_arm64e.deb
-Size: 36562
-MD5sum: 43ac1fce63db713e857ced5aee776208
-SHA1: ea3eff25b67de895a2ee9859d2fcd55d36a04b56
-SHA256: 3251eb15911caa5b9f37b2c09189a23e6214eb7c888258c21b5ecd28580b6726
-Depiction: https://apt.mjh.im/depiction/web/spoofnotify.roothide.html?v=53a8fb5c2424
-SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
-ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
-Icon: https://apt.mjh.im/assets/spoofnotify.roothide/icon.png
-Homepage: https://tongzhi.weiaifadian.com/
-
 Package: com.ntm.notifymanager
 Architecture: iphoneos-arm64
 Version: 2.3.14
@@ -26690,3 +26450,243 @@ Description: Unlocks the Pro membership of 飓风相机 on this device.
 Name: 飓风相机 PRO
 Author: Apelin
 icon: https://huayuarc.github.io/icon/jufengvip.jpg
+
+Package: im.mjh.doleo
+Name: Doleo
+Description: Download and keep local DEB packages in Sileo.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Icon: https://apt.mjh.im/assets/im.mjh.doleo/icon.png
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Installed-Size: 1008
+Filename: https://apt.mjh.im/pkg/e3830a2bdab2/Doleo_1.0.4_arm64.deb
+Size: 241674
+MD5sum: 3e63e8e78b9683c0d6a6410e7eded220
+SHA1: c0ece18a8adf925e1f4be5a4c57a23d71887c508
+SHA256: e3830a2bdab2cae5e277e2c033fe793dd4b918f9b55819bb558e01e43e58ea1b
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.html?v=eb5f01c2fe2f
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
+Icon: https://apt.mjh.im/assets/im.mjh.doleo/icon.png
+Depends: firmware (>= 15.0), mobilesubstrate, dpkg
+Homepage: https://5hux1n.github.io/Doleo/
+
+Package: im.mjh.doleo.roothide
+Name: Doleo (Roothide)
+Description: Download and keep local DEB packages in Sileo.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Installed-Size: 1008
+Filename: https://apt.mjh.im/pkg/9f45f92870db/Doleo_1.0.4_arm64e.deb
+Size: 241568
+MD5sum: 89bef34efce027a460b3fa00b04fcb3a
+SHA1: 48602daddfcd2a58e856d0a7e85db89be2c75388
+SHA256: 9f45f92870db2c43308f8df51e91000e815b90758e12f2b1bafe0572504e92bb
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.roothide.html?v=4042927fcf89
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
+Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
+Depends: firmware (>= 15.0), mobilesubstrate, dpkg
+Homepage: https://5hux1n.github.io/Doleo/
+
+Package: danmutool
+Name: 弹幕助手
+Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 2.1.0
+Installed-Size: 1520
+Icon: https://apt.mjh.im/assets/danmutool/icon.png
+Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=be5c749d6e40
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
+Filename: https://apt.mjh.im/pkg/2e5a7e0b7199/danmutool_2.1.0_iphoneos-arm64.deb
+Size: 387686
+MD5sum: af359e87e8f0a4865e7f39d4bb0dcb64
+SHA1: 31382ae873e712bcf2f802586ed612e3c1f67d7e
+SHA256: 2e5a7e0b7199f18b3f9291ebaa01cf4bab686d70db6881f7365f968537b2dd4f
+Homepage: https://dmzs.weiaifadian.com/
+Conflicts: im.mjh.danmutool
+Replaces: im.mjh.danmutool
+Provides: im.mjh.danmutool
+
+Package: danmutool.roothide
+Name: 弹幕助手 (Roothide)
+Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 2.1.0
+Installed-Size: 1536
+Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=d06bf9c53c9a
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
+Filename: https://apt.mjh.im/pkg/f9082c0a30aa/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
+Size: 391368
+MD5sum: 1bca7301fa3f25ecb3c333706a6209ad
+SHA1: 5519f1921e95e53b28dc5f73c9c0cdcb4769efd4
+SHA256: f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf
+Homepage: https://dmzs.weiaifadian.com/
+Conflicts: im.mjh.danmutool.roothide
+Replaces: im.mjh.danmutool.roothide
+Provides: im.mjh.danmutool.roothide
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Homepage: https://xianyu.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ffd0f182b453
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ae1bbabe7376
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ae1bbabe7376
+Filename: https://apt.mjh.im/pkg/8701c0fd86a5/%E9%97%B2%E9%B1%BC%E5%8A%A9%E6%89%8B_3.3.3_rootless.deb
+Size: 925574
+SHA256: 8701c0fd86a51ce5b6145d1e4b2cd05915fff3d8cfc17c526f6efce2781170c0
+SHA1: f39fb12bae0f2fdd6a8e25464697371e49dcf4be
+MD5sum: 7c9da75b4294aa43e67a5c54eef7261a
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
+Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
+
+Package: im.mjh.xianyuadblock.roothide
+Name: 闲鱼助手 (Roothide)
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Homepage: https://xianyu.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=a2c36d5396db
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3018f3301aa0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3018f3301aa0
+Filename: https://apt.mjh.im/pkg/5d06749c55fa/%E9%97%B2%E9%B1%BC%E5%8A%A9%E6%89%8B_3.3.3_roothide.deb
+Size: 927082
+SHA256: 5d06749c55fafa3845cc8d8d4ef954bf58a5aca1b9ff51731976e255fea9a4e8
+SHA1: 7a9a66fca7cfcbd79cebd7f219e8953c182802dc
+MD5sum: cd43f0c83c3888af83d9c45e4d8a6faa
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
+Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
+
+Package: fanqiefn
+Name: 番茄净化
+Maintainer: junhong
+Author: junhong
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Homepage: https://fanqie.weiaifadian.com
+Architecture: iphoneos-arm64
+Version: 3.5.3
+Installed-Size: 5656
+Filename: https://apt.mjh.im/pkg/80bcffda22fb/fanqiefn_3.5.3_arm64.deb
+Size: 2453752
+MD5sum: 3b1ddb9a5b3aa1b13a0a53c88bd8bc24
+SHA1: 9b5a77f3d8ded354bd92f84a518e23b39bdada3a
+SHA256: 80bcffda22fbed65ad1061017aff06ba4dfe0411bff742cd526c9c8d00446f0b
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=7b765faec1ac
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
+Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.2.13
+Installed-Size: 16112
+Homepage: https://hongguo.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
+Filename: https://apt.mjh.im/pkg/57c21137f468/%E7%BA%A2%E6%9E%9C%E5%87%80%E5%8C%96_2.2.13_rootless.deb
+Size: 8173782
+MD5sum: cac7362e3be4b7cb63d48528abc60526
+SHA1: be922d8a57d7ffe8e0232e63c6d2965dce395373
+SHA256: 57c21137f468b1ab8a9c0d33ee222044935d8974d70da12b323a8a8c431ce23b
+Depends: firmware (>= 15.0), mobilesubstrate
+
+Package: spoofnotify
+Name: 通知权限伪装
+Description: 从虚拟权限插件独立出来的通知权限伪装插件
+ 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
+ App 正常开启通知权限时不会被拦截，通知提醒正常放行。
+ .
+ 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
+ .
+ 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
+ 即可生效，默认伪装已开启通知权限，无需配置。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 300
+Filename: https://apt.mjh.im/pkg/spoofnotify-1.0.2/SpoofNotify_1.0.2_arm64.deb
+Size: 36646
+MD5sum: f2c442b8e1183057234a97d1c0ef3945
+SHA1: e40f23f9191143047099ec188da7e56626163021
+SHA256: 439cda8717aec660983a5cda5d4842e06e73219004b3a1aee8f22fe75812b807
+Depiction: https://apt.mjh.im/depiction/web/spoofnotify.html?v=1f14a4b1f9ea
+SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
+ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
+Icon: https://apt.mjh.im/assets/spoofnotify/icon.png
+Homepage: https://tongzhi.weiaifadian.com/
+
+Package: spoofnotify.roothide
+Name: 通知权限伪装 (Roothide)
+Description: 从虚拟权限插件独立出来的通知权限伪装插件
+ 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
+ App 正常开启通知权限时不会被拦截，通知提醒正常放行。
+ .
+ 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
+ .
+ 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
+ 即可生效，默认伪装已开启通知权限，无需配置。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 300
+Filename: https://apt.mjh.im/pkg/spoofnotify-1.0.2/SpoofNotify_1.0.2_arm64e.deb
+Size: 36562
+MD5sum: 43ac1fce63db713e857ced5aee776208
+SHA1: ea3eff25b67de895a2ee9859d2fcd55d36a04b56
+SHA256: 3251eb15911caa5b9f37b2c09189a23e6214eb7c888258c21b5ecd28580b6726
+Depiction: https://apt.mjh.im/depiction/web/spoofnotify.roothide.html?v=53a8fb5c2424
+SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
+ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
+Icon: https://apt.mjh.im/assets/spoofnotify.roothide/icon.png
+Homepage: https://tongzhi.weiaifadian.com/
