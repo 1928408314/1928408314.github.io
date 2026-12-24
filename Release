@@ -3,16 +3,14 @@ Label: 爱玩机
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 爱玩机
 Support: https://1928408314.github.io/
 Icon: https://1928408314.github.io/CydiaIcon.png
 MD5Sum:
- 96b6d167e39e277987e563a93b03fb6e  2899259 Packages
- 37955d1bdb41c51b352280f2a7420e5f  670015 Packages.gz
- cb7ed21f68fe007b0407b8ac183a0f66  515956 Packages.bz2
+ d9013898236aaf9bbcaacbbce31ea856  2063705 Packages
+ fce48c378d7bffe02ec806a901c25b9d  416062 Packages.gz
 SHA256:
- 7bd2f39e00d272bf27a50401976423ede532fc5900b0415cdc02a001a5206c9d  2899259 Packages
- b4faad6681f0d84d73e93e6264dd0484e7ad4ea72e1421bc05221d47086967f7  670015 Packages.gz
- 12819c5f53570085d832e0693ab0a18a830ec15ddba3b2ffc2b4d0b487a340d8  515956 Packages.bz2
+ 39954a32106f7d55a8932fb236647fa36135bf63cdd76fc678c30b9561a22eb2  2063705 Packages
+ 0b8f8d2d5f21b25fceeccfc901fb78c04e25aa17798c8d46f9f9ae5c30c921e3  416062 Packages.gz
