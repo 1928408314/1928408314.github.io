@@ -18,12 +18,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 必须拿完整历史：缩水事故后要能从历史版本里挑「最完整的上一版 Packages」做继承基线
+          fetch-depth: 0
+
       - name: Install tools
-        run: sudo apt-get update && sudo apt-get install -y apt-utils dpkg-dev
+        run: sudo apt-get update && sudo apt-get install -y apt-utils dpkg-dev bzip2
+
+      - name: Pick fullest previous index
+        run: |
+          set -e
+          best=""; bestn=0
+          for sha in $(git log --format=%H -n 25 -- Packages); do
+            n=$(git show "$sha:Packages" 2>/dev/null | grep -c '^Package: ' || true)
+            if [ "${n:-0}" -gt "$bestn" ]; then bestn=$n; best="$sha"; fi
+          done
+          if [ -n "$best" ]; then
+            git show "$best:Packages" > /tmp/Packages.prev
+            echo "继承基线: $best ($bestn 条)"
+          else
+            echo "无历史 Packages"
+          fi
+
       - name: Build index
         env:
           GH_OWNER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
+          PREV_PACKAGES: /tmp/Packages.prev
         run: |
           set -e
           # 仓库名等于 owner.github.io 时，Pages 根地址是 https://owner.github.io/
@@ -35,7 +56,10 @@ jobs:
           export REPO_URL
           echo "源地址: $REPO_URL"
           bash scripts/make-index.sh || { echo "::error::make-index.sh 失败"; exit 1; }
-          echo "---- 生成的 Packages ----"; cat Packages
+          echo "---- 索引概况 ----"
+          grep -c '^Package: ' Packages || true
+          echo "---- 闲鱼助手条目 ----"
+          awk 'BEGIN{RS="\n\n"} /^Package: im.mjh.xianyuadblock/' Packages | grep -E '^(Package|Version|Architecture|Filename|Size):' || true
       - name: Commit and push
         run: |
           git config user.name  "github-actions[bot]"
